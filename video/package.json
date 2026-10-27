@@ -1,0 +1,30 @@
+{
+  "name": "tragram-promo-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "voice": "node scripts/voice.mjs",
+    "voice:ar": "node scripts/voice-ar.mjs",
+    "audio": "node scripts/audio.mjs",
+    "audio:ar": "node scripts/audio.mjs ar",
+    "studio": "remotion studio",
+    "render": "node scripts/render.mjs",
+    "render:ar": "node scripts/render.mjs ar",
+    "stills": "node scripts/stills.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.533",
+    "@remotion/cli": "4.0.533",
+    "@remotion/renderer": "4.0.533",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.533"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "kokoro-js": "1.2.1",
+    "puppeteer-core": "25.12.0",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,638 @@
+{
+ "screens": {
+  "home": "<div class=\"app scr-home\" data-screen=\"home\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"home-hdr\">\n        <div class=\"col\" style=\"align-items:flex-start\">\n          <div class=\"TB20\">مرحبًا، أحمد 👋</div>\n          <div class=\"row\" style=\"gap:14px\">\n            <div class=\"acct R14 c-sub\"><bdi dir=\"ltr\">#51234870</bdi><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-chevDown\" width=\"100%\" height=\"100%\"></use></svg></div>\n            <div class=\"row\" style=\"gap:7px\"><span class=\"tag green\"><bdi dir=\"ltr\">Real</bdi></span><span class=\"tag dark\"><bdi dir=\"ltr\">MT5</bdi></span><span class=\"tag dark\"><bdi dir=\"ltr\">USD</bdi></span></div>\n          </div>\n        </div>\n        <div class=\"bell\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-bell\" width=\"100%\" height=\"100%\"></use></svg><i></i></div>\n      </div>\n      <div class=\"overview\">\n        <div class=\"R14\">الرصيد</div>\n        <div class=\"TB32\"><bdi dir=\"ltr\">$24,860.42</bdi></div>\n        <div class=\"row\"><span class=\"pnl R14\"><svg class=\"ic \" style=\"width:20px;height:20px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$1,284.50</bdi></span><span class=\"R14 c-green\"><bdi dir=\"ltr\">&nbsp;(5.45%)</bdi></span></div>\n        <div class=\"stats\">\n          <div class=\"stat\"><div style=\"flex:1\"><div class=\"ib\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"TB14\"><bdi dir=\"ltr\">MT5/MT4</bdi></div>\n            <div class=\"st\"><span class=\"dot\"></span><span class=\"R12 c-sub\">متصل</span></div></div>\n          <div class=\"stat\"><div style=\"flex:1\"><div class=\"ib\" style=\"color:#696F74\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plane\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"TB14\">تيليجرام</div>\n            <div class=\"st\"><span class=\"dot\"></span><span class=\"R12 c-sub\">متصل</span></div></div>\n        </div>\n      </div>\n      <div class=\"plan\">\n        <div class=\"row\" style=\"gap:9px;align-items:center\">\n          <div class=\"pi\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-crown\" width=\"100%\" height=\"100%\"></use></svg></div>\n          <div class=\"col\" style=\"align-items:flex-start\">\n            <div class=\"R12 c-sub\" style=\"line-height:15px\">الخطة الحالية</div>\n            <div class=\"row\" style=\"gap:5px;margin-top:6px\"><span style=\"font:700 19px/normal Aeonik;color:#fff\"><bdi dir=\"ltr\">Pro</bdi></span>\n              <span class=\"ptag\" style=\"background:#26292E;color:var(--sub)\">شهري</span><span class=\"ptag\" style=\"background:#153829;color:var(--green)\">نشط</span></div>\n            <div class=\"R12 c-sub\" style=\"margin-top:6px;line-height:15px\">يتجدد في Nov 2, 2026 (متبقي 30 يوم)</div>\n          </div>\n        </div>\n        <svg class=\"ic \" style=\"width:26px;height:26px;align-self:center;color:#fff\" aria-hidden=\"true\"><use href=\"#i-chevRight\" width=\"100%\" height=\"100%\"></use></svg>\n      </div>\n      <div class=\"tabs\"><div class=\"rowt\">\n          <div class=\"t on\">مفتوحة <span class=\"cnt\"><bdi dir=\"ltr\">2</bdi></span></div><div class=\"t\">معلقة</div>\n          <div class=\"t\">مغلقة <span class=\"cnt\" style=\"color:var(--sub)\"><bdi dir=\"ltr\">312</bdi></span></div></div>\n        <div class=\"ind\" style=\"left: 310px; width: 118px;\"></div></div>\n      <div class=\"sec-h\"><div class=\"row\" style=\"gap:9px\"><span data-k=\"av\" data-kind=\"aurum\" data-size=\"24\" class=\"av\" style=\"width: 24px; height: 24px; background: radial-gradient(circle at 32% 26%, rgb(255, 231, 161) 0%, rgb(227, 171, 49) 42%, rgb(140, 91, 16) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\"><g fill=\"#5A3A08\"><path d=\"M8.2 10.6h7.6l1 4.1H7.2z\"></path><path d=\"M3.6 15.9h7.6l1 4.1H2.6z\" opacity=\".92\"></path><path d=\"M12.8 15.9h7.6l1 4.1h-9.6z\" opacity=\".92\"></path></g><path d=\"M9.4 6.2 12 3.6l2.6 2.6\" fill=\"none\" stroke=\"#5A3A08\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span><span class=\"R14\"><bdi dir=\"ltr\">Aurum Gold Signals</bdi></span></div><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$184.20</bdi></span></div>\n      <div class=\"order\">\n      <div class=\"l\"><span class=\"pair\" data-k=\"pair\" data-b=\"xau\" data-q=\"usd\" data-size=\"26\" style=\"height: 26px; width: 26px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:17.875px;height:17.875px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjRTZDNzg5Ii8+PHBhdGggZD0iTTI2IDE4aDEybDMgOUgyM3oiIGZpbGw9IiNBODc0MkEiLz48cGF0aCBkPSJNMjYuNiAxOS4yaDEwLjhsLjkgMi42SDI1Ljd6IiBmaWxsPSIjRDlBNzVBIiBvcGFjaXR5PSIuNTUiLz48cGF0aCBkPSJNMTYgMzFoMTJsMyA5SDEzeiIgZmlsbD0iI0E4NzQyQSIvPjxwYXRoIGQ9Ik0xNi42IDMyLjJoMTAuOGwuOSAyLjZIMTUuN3oiIGZpbGw9IiNEOUE3NUEiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik0zNiAzMWgxMmwzIDlIMzN6IiBmaWxsPSIjQTg3NDJBIi8+PHBhdGggZD0iTTM2LjYgMzIuMmgxMC44bC45IDIuNkgzNS43eiIgZmlsbD0iI0Q5QTc1QSIgb3BhY2l0eT0iLjU1Ii8+PC9nPjwvc3ZnPgo=\" style=\"width:17.875px;height:17.875px\"></span>\n        <div class=\"col\" style=\"align-items:flex-start\">\n          <div class=\"sym\"><span class=\"TB14 c-white\"><bdi dir=\"ltr\">XAUUSD</bdi></span></div>\n          <div class=\"det R12\"><span class=\"c-primary\"><bdi dir=\"ltr\">Buy 0.12 lot&nbsp;</bdi></span><span class=\"c-sub\"><bdi dir=\"ltr\">at 4,412.50</bdi></span></div>\n          <div class=\"tps\"><span class=\"tp hit\"><bdi dir=\"ltr\">TP1 4,418.00</bdi><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"tp \"><bdi dir=\"ltr\">TP2 4,430.00</bdi></span><span class=\"tp \"><bdi dir=\"ltr\">TP3 4,445.00</bdi></span></div>\n        </div></div>\n      <div class=\"r\"><span class=\"R12\"><bdi dir=\"ltr\">$4,427.85</bdi></span><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$184.20</bdi></span></div></div>\n      <div class=\"sec-h\" style=\"margin-top:16px\"><div class=\"row\" style=\"gap:9px\"><span data-k=\"av\" data-kind=\"northline\" data-size=\"24\" class=\"av\" style=\"width: 24px; height: 24px; background: linear-gradient(140deg, rgb(74, 140, 255) 0%, rgb(26, 85, 214) 50%, rgb(13, 44, 122) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 17 9 11.5l3.5 3L20 7\"></path><path d=\"M14.6 7H20v5.4\"></path></svg></span><span class=\"R14\"><bdi dir=\"ltr\">Northline FX</bdi></span></div><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$61.20</bdi></span></div>\n      <div class=\"order\">\n      <div class=\"l\"><span class=\"pair\" data-k=\"pair\" data-b=\"eur\" data-q=\"usd\" data-size=\"26\" style=\"height: 26px; width: 26px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:17.875px;height:17.875px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMDAzOUE2Ii8+PHBvbHlnb24gcG9pbnRzPSI1MS4wMCwyOC42MCA1MS44NCwzMC44NCA1NC4yMywzMC45NSA1Mi4zNiwzMi40NCA1My4wMCwzNC43NSA1MS4wMCwzMy40MyA0OS4wMCwzNC43NSA0OS42NCwzMi40NCA0Ny43NywzMC45NSA1MC4xNiwzMC44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iNDguNDUsMzguMTAgNDkuMjksNDAuMzQgNTEuNjksNDAuNDUgNDkuODEsNDEuOTQgNTAuNDUsNDQuMjUgNDguNDUsNDIuOTMgNDYuNDYsNDQuMjUgNDcuMTAsNDEuOTQgNDUuMjIsNDAuNDUgNDcuNjIsNDAuMzQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDQ1LjA1IDQyLjM0LDQ3LjMwIDQ0LjczLDQ3LjQwIDQyLjg2LDQ4LjkwIDQzLjUwLDUxLjIxIDQxLjUwLDQ5Ljg4IDM5LjUwLDUxLjIxIDQwLjE0LDQ4LjkwIDM4LjI3LDQ3LjQwIDQwLjY2LDQ3LjMwIiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIzMi4wMCw0Ny42MCAzMi44NCw0OS44NCAzNS4yMyw0OS45NSAzMy4zNiw1MS40NCAzNC4wMCw1My43NSAzMi4wMCw1Mi40MyAzMC4wMCw1My43NSAzMC42NCw1MS40NCAyOC43Nyw0OS45NSAzMS4xNiw0OS44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsNDUuMDUgMjMuMzQsNDcuMzAgMjUuNzMsNDcuNDAgMjMuODYsNDguOTAgMjQuNTAsNTEuMjEgMjIuNTAsNDkuODggMjAuNTAsNTEuMjEgMjEuMTQsNDguOTAgMTkuMjcsNDcuNDAgMjEuNjYsNDcuMzAiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjE1LjU1LDM4LjEwIDE2LjM4LDQwLjM0IDE4Ljc4LDQwLjQ1IDE2LjkwLDQxLjk0IDE3LjU0LDQ0LjI1IDE1LjU1LDQyLjkzIDEzLjU1LDQ0LjI1IDE0LjE5LDQxLjk0IDEyLjMxLDQwLjQ1IDE0LjcxLDQwLjM0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMy4wMCwyOC42MCAxMy44NCwzMC44NCAxNi4yMywzMC45NSAxNC4zNiwzMi40NCAxNS4wMCwzNC43NSAxMy4wMCwzMy40MyAxMS4wMCwzNC43NSAxMS42NCwzMi40NCA5Ljc3LDMwLjk1IDEyLjE2LDMwLjg0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxNS41NSwxOS4xMCAxNi4zOCwyMS4zNCAxOC43OCwyMS40NSAxNi45MCwyMi45NCAxNy41NCwyNS4yNSAxNS41NSwyMy45MyAxMy41NSwyNS4yNSAxNC4xOSwyMi45NCAxMi4zMSwyMS40NSAxNC43MSwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsMTIuMTUgMjMuMzQsMTQuMzkgMjUuNzMsMTQuNDkgMjMuODYsMTUuOTkgMjQuNTAsMTguMzAgMjIuNTAsMTYuOTcgMjAuNTAsMTguMzAgMjEuMTQsMTUuOTkgMTkuMjcsMTQuNDkgMjEuNjYsMTQuMzkiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjMyLjAwLDkuNjAgMzIuODQsMTEuODQgMzUuMjMsMTEuOTUgMzMuMzYsMTMuNDQgMzQuMDAsMTUuNzUgMzIuMDAsMTQuNDMgMzAuMDAsMTUuNzUgMzAuNjQsMTMuNDQgMjguNzcsMTEuOTUgMzEuMTYsMTEuODQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDEyLjE1IDQyLjM0LDE0LjM5IDQ0LjczLDE0LjQ5IDQyLjg2LDE1Ljk5IDQzLjUwLDE4LjMwIDQxLjUwLDE2Ljk3IDM5LjUwLDE4LjMwIDQwLjE0LDE1Ljk5IDM4LjI3LDE0LjQ5IDQwLjY2LDE0LjM5IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSI0OC40NSwxOS4xMCA0OS4yOSwyMS4zNCA1MS42OSwyMS40NSA0OS44MSwyMi45NCA1MC40NSwyNS4yNSA0OC40NSwyMy45MyA0Ni40NiwyNS4yNSA0Ny4xMCwyMi45NCA0NS4yMiwyMS40NSA0Ny42MiwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjwvZz48L3N2Zz4K\" style=\"width:17.875px;height:17.875px\"></span>\n        <div class=\"col\" style=\"align-items:flex-start\">\n          <div class=\"sym\"><span class=\"TB14 c-white\"><bdi dir=\"ltr\">EURUSD</bdi></span></div>\n          <div class=\"det R12\"><span class=\"c-red\"><bdi dir=\"ltr\">Sell 0.40 lot&nbsp;</bdi></span><span class=\"c-sub\"><bdi dir=\"ltr\">at 1.17420</bdi></span></div>\n          <div class=\"tps\"><span class=\"tp hit\"><bdi dir=\"ltr\">TP1 1.17300</bdi><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"tp \"><bdi dir=\"ltr\">TP2 1.17150</bdi></span><span class=\"tp \"><bdi dir=\"ltr\">TP3 1.17000</bdi></span></div>\n        </div></div>\n      <div class=\"r\"><span class=\"R12\"><bdi dir=\"ltr\">$1.17267</bdi></span><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$61.20</bdi></span></div></div>\n      <div class=\"tabbar\" data-k=\"tabbar\" data-on=\"home\"><div class=\"tab on\"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-home\" width=\"100%\" height=\"100%\"></use></svg><span>الرئيسية</span></div><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-flame\" width=\"100%\" height=\"100%\"></use></svg><span>القنوات</span></div><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-news\" width=\"100%\" height=\"100%\"></use></svg><span>الأخبار</span></div><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-user\" width=\"100%\" height=\"100%\"></use></svg><span>الملف الشخصي</span></div></div><div class=\"home-ind\"></div></div>",
+  "channels": "<div class=\"app scr-channels\" data-screen=\"channels\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"hdr\"><span class=\"title\" style=\"font-size:21px\">القنوات</span><span class=\"act\"><svg class=\"ic \" style=\"width:16px;height:16px\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div>\n      <div class=\"list\">\n        <div class=\"ch\"><span data-k=\"av\" data-kind=\"aurum\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: radial-gradient(circle at 32% 26%, rgb(255, 231, 161) 0%, rgb(227, 171, 49) 42%, rgb(140, 91, 16) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\"><g fill=\"#5A3A08\"><path d=\"M8.2 10.6h7.6l1 4.1H7.2z\"></path><path d=\"M3.6 15.9h7.6l1 4.1H2.6z\" opacity=\".92\"></path><path d=\"M12.8 15.9h7.6l1 4.1h-9.6z\" opacity=\".92\"></path></g><path d=\"M9.4 6.2 12 3.6l2.6 2.6\" fill=\"none\" stroke=\"#5A3A08\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span>\n      <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Aurum Gold Signals</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 12,480 أعضاء</span>\n      <span class=\"pill \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$3,482.60</bdi></span></div></div>\n      <span class=\"switch on\"></span></div>\n        <div class=\"ch\"><span data-k=\"av\" data-kind=\"northline\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: linear-gradient(140deg, rgb(74, 140, 255) 0%, rgb(26, 85, 214) 50%, rgb(13, 44, 122) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 17 9 11.5l3.5 3L20 7\"></path><path d=\"M14.6 7H20v5.4\"></path></svg></span>\n      <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Northline FX</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 8,315 أعضاء</span>\n      <span class=\"pill \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$1,912.40</bdi></span></div></div>\n      <span class=\"switch on\"></span></div>\n        <div class=\"ch\"><span data-k=\"av\" data-kind=\"pipwave\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: linear-gradient(140deg, rgb(47, 224, 192) 0%, rgb(17, 160, 142) 48%, rgb(7, 90, 90) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.1\" stroke-linecap=\"round\"><path d=\"M2.5 13.5c2.4 0 2.4-5 4.8-5s2.4 8 4.7 8 2.4-11 4.8-11 2.4 8 4.7 8\"></path></svg></span>\n      <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Pipwave Trading</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 3,902 أعضاء</span>\n      <span class=\"pill \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$684.25</bdi></span></div></div>\n      <span class=\"switch on\"></span></div>\n        <div class=\"ch\"><span data-k=\"av\" data-kind=\"atlas\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: linear-gradient(140deg, rgb(169, 139, 255) 0%, rgb(109, 70, 232) 50%, rgb(52, 24, 143) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.7\"><circle cx=\"12\" cy=\"12\" r=\"8.6\"></circle><ellipse cx=\"12\" cy=\"12\" rx=\"3.9\" ry=\"8.6\"></ellipse><path d=\"M3.6 12h16.8M5.2 7.6h13.6M5.2 16.4h13.6\"></path></svg></span>\n      <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Atlas Swing Room</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 1,276 أعضاء</span>\n      <span class=\"pill \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$248.10</bdi></span></div></div>\n      <span class=\"switch \"></span></div>\n        <div class=\"ch\"><span data-k=\"av\" data-kind=\"meridian\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: linear-gradient(140deg, rgb(255, 194, 122) 0%, rgb(255, 138, 42) 48%, rgb(180, 70, 8) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\"><g stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M6 4.5v15M12 3v18M18 6v12\"></path></g><g fill=\"#fff\"><rect x=\"4\" y=\"8\" width=\"4\" height=\"7.5\" rx=\"1\"></rect><rect x=\"10\" y=\"6\" width=\"4\" height=\"9.5\" rx=\"1\"></rect><rect x=\"16\" y=\"9\" width=\"4\" height=\"5.5\" rx=\"1\"></rect></g></svg></span>\n      <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Meridian Forex VIP</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 5,640 أعضاء</span>\n      <span class=\"pill neg\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendDown\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">-$92.30</bdi></span></div></div>\n      <span class=\"switch \"></span></div>\n      </div>\n      <div class=\"tabbar\" data-k=\"tabbar\" data-on=\"channels\"><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-home\" width=\"100%\" height=\"100%\"></use></svg><span>الرئيسية</span></div><div class=\"tab on\"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-flame\" width=\"100%\" height=\"100%\"></use></svg><span>القنوات</span></div><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-news\" width=\"100%\" height=\"100%\"></use></svg><span>الأخبار</span></div><div class=\"tab \"><svg class=\"ic\" style=\"\" aria-hidden=\"true\"><use href=\"#i-user\" width=\"100%\" height=\"100%\"></use></svg><span>الملف الشخصي</span></div></div><div class=\"home-ind\"></div></div>",
+  "profile": "<div class=\"app scr-profile\" data-screen=\"profile\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"hdr\" style=\"justify-content:space-between\"><svg class=\"ic back\" style=\"position:static;width:38px;height:38px\" aria-hidden=\"true\"><use href=\"#i-back\" width=\"100%\" height=\"100%\"></use></svg><span class=\"act\" style=\"position:static\"><svg class=\"ic \" style=\"width:19px;height:19px\" aria-hidden=\"true\"><use href=\"#i-gear\" width=\"100%\" height=\"100%\"></use></svg></span></div>\n      <div class=\"hero\"><span data-k=\"av\" data-kind=\"aurum\" data-size=\"104\" class=\"av\" style=\"width: 104px; height: 104px; background: radial-gradient(circle at 32% 26%, rgb(255, 231, 161) 0%, rgb(227, 171, 49) 42%, rgb(140, 91, 16) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\"><g fill=\"#5A3A08\"><path d=\"M8.2 10.6h7.6l1 4.1H7.2z\"></path><path d=\"M3.6 15.9h7.6l1 4.1H2.6z\" opacity=\".92\"></path><path d=\"M12.8 15.9h7.6l1 4.1h-9.6z\" opacity=\".92\"></path></g><path d=\"M9.4 6.2 12 3.6l2.6 2.6\" fill=\"none\" stroke=\"#5A3A08\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span>\n        <div class=\"TB20\" style=\"margin-top:12px\"><bdi dir=\"ltr\">Aurum Gold Signals</bdi></div><div class=\"R14 c-sub meta\"><bdi>@aurumgoldsignals</bdi> • 12,480 أعضاء</div></div>\n      <div class=\"grid4\">\n        <div class=\"sc4\"><span class=\"ib\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg></span><div><div class=\"v c-success\"><bdi dir=\"ltr\">+$3,482.60</bdi></div><div class=\"l\">إجمالي الربح</div></div></div>\n        <div class=\"sc4\"><span class=\"ib\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg></span><div><div class=\"v\"><bdi dir=\"ltr\">146</bdi></div><div class=\"l\">الصفقات المنفذة</div></div></div>\n        <div class=\"sc4\"><span class=\"ib\" style=\"color:#009940\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg></span><div><div class=\"v\"><bdi dir=\"ltr\">98</bdi></div><div class=\"l\">الصفقات الرابحة</div></div></div>\n        <div class=\"sc4\"><span class=\"ib\" style=\"color:#D22A00\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendDown\" width=\"100%\" height=\"100%\"></use></svg></span><div><div class=\"v\"><bdi dir=\"ltr\">48</bdi></div><div class=\"l\">الصفقات الخاسرة</div></div></div>\n      </div>\n      <div class=\"chart\"><span class=\"badge2\">إجمالي الربح</span><div class=\"val\"><bdi dir=\"ltr\">+$2,946.80</bdi></div>\n        <div class=\"ranges\"><span>أسبوع</span><span>شهر</span><span class=\"on\">3 أشهر</span><span>سنة</span><span>الكل</span></div>\n        <div class=\"plot\"><svg class=\"plotsvg\" width=\"402\" height=\"206\" style=\"position:absolute;left:-12px;top:0\"><defs><linearGradient id=\"af\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1A69F1\" stop-opacity=\".38\"></stop><stop offset=\"1\" stop-color=\"#1A69F1\" stop-opacity=\"0\"></stop></linearGradient></defs>\n      <line x1=\"12\" x2=\"340\" y1=\"166\" y2=\"166\" stroke=\"rgba(255,255,255,.09)\" stroke-width=\"1\"></line><line x1=\"12\" x2=\"340\" y1=\"121\" y2=\"121\" stroke=\"rgba(255,255,255,.09)\" stroke-width=\"1\"></line><line x1=\"12\" x2=\"340\" y1=\"76\" y2=\"76\" stroke=\"rgba(255,255,255,.09)\" stroke-width=\"1\"></line><line x1=\"12\" x2=\"340\" y1=\"31\" y2=\"31\" stroke=\"rgba(255,255,255,.09)\" stroke-width=\"1\"></line><path d=\"M24,166C26.77173913043478,165.1 35.641304347826086,161.04999999999998 40.630434782608695,160.6C45.619565217391305,160.15 48.94565217391305,164.95000000000002 53.934782608695656,163.3C58.923913043478265,161.65 65.57608695652173,152.35 70.56521739130434,150.7C75.55434782608695,149.04999999999998 78.8804347826087,155.425 83.86956521739131,153.4C88.85869565217392,151.375 95.51086956521739,140.5 100.5,138.55C105.48913043478261,136.60000000000002 109.36956521739131,143.27499999999998 113.80434782608697,141.7C118.23913043478262,140.125 122.67391304347825,130.75 127.1086956521739,129.1C131.54347826086956,127.45 135.42391304347825,133.9 140.41304347826087,131.8C145.4021739130435,129.70000000000002 152.05434782608694,118.45 157.04347826086956,116.5C162.0326086956522,114.55 165.91304347826087,122.19999999999999 170.34782608695653,120.1C174.7826086956522,118 179.2173913043478,105.92500000000001 183.65217391304347,103.9C188.08695652173913,101.875 192.52173913043475,109.67499999999998 196.9565217391304,107.94999999999999C201.39130434782606,106.225 205.82608695652175,95.425 210.2608695652174,93.55C214.69565217391306,91.675 219.1304347826087,98.5 223.56521739130434,96.7C228,94.9 232.43478260869566,86.275 236.8695652173913,82.75C241.30434782608697,79.225 245.7391304347826,75.775 250.17391304347825,75.55C254.6086956521739,75.32499999999999 259.0434782608696,83.12499999999999 263.47826086956525,81.39999999999999C267.9130434782609,79.675 272.34782608695656,69.175 276.7826086956522,65.2C281.2173913043478,61.225 285.6521739130435,58.225 290.0869565217391,57.55C294.52173913043475,56.87499999999999 298.9565217391304,63.24999999999999 303.39130434782606,61.14999999999999C307.82608695652175,59.04999999999999 312.2608695652174,49.57600000000001 316.69565217391306,44.95C321.13043478260875,40.324 327.7826086956522,35.31999999999998 330,33.39399999999998L330,184L24,184Z\" fill=\"url(#af)\"></path><path d=\"M24,166C26.77173913043478,165.1 35.641304347826086,161.04999999999998 40.630434782608695,160.6C45.619565217391305,160.15 48.94565217391305,164.95000000000002 53.934782608695656,163.3C58.923913043478265,161.65 65.57608695652173,152.35 70.56521739130434,150.7C75.55434782608695,149.04999999999998 78.8804347826087,155.425 83.86956521739131,153.4C88.85869565217392,151.375 95.51086956521739,140.5 100.5,138.55C105.48913043478261,136.60000000000002 109.36956521739131,143.27499999999998 113.80434782608697,141.7C118.23913043478262,140.125 122.67391304347825,130.75 127.1086956521739,129.1C131.54347826086956,127.45 135.42391304347825,133.9 140.41304347826087,131.8C145.4021739130435,129.70000000000002 152.05434782608694,118.45 157.04347826086956,116.5C162.0326086956522,114.55 165.91304347826087,122.19999999999999 170.34782608695653,120.1C174.7826086956522,118 179.2173913043478,105.92500000000001 183.65217391304347,103.9C188.08695652173913,101.875 192.52173913043475,109.67499999999998 196.9565217391304,107.94999999999999C201.39130434782606,106.225 205.82608695652175,95.425 210.2608695652174,93.55C214.69565217391306,91.675 219.1304347826087,98.5 223.56521739130434,96.7C228,94.9 232.43478260869566,86.275 236.8695652173913,82.75C241.30434782608697,79.225 245.7391304347826,75.775 250.17391304347825,75.55C254.6086956521739,75.32499999999999 259.0434782608696,83.12499999999999 263.47826086956525,81.39999999999999C267.9130434782609,79.675 272.34782608695656,69.175 276.7826086956522,65.2C281.2173913043478,61.225 285.6521739130435,58.225 290.0869565217391,57.55C294.52173913043475,56.87499999999999 298.9565217391304,63.24999999999999 303.39130434782606,61.14999999999999C307.82608695652175,59.04999999999999 312.2608695652174,49.57600000000001 316.69565217391306,44.95C321.13043478260875,40.324 327.7826086956522,35.31999999999998 330,33.39399999999998\" fill=\"none\" stroke=\"#1A69F1\" stroke-width=\"2.6\" stroke-linejoin=\"round\"></path>\n      <circle cx=\"330\" cy=\"33.39399999999998\" r=\"4.5\" fill=\"#1A69F1\" stroke=\"#fff\" stroke-width=\"2\"></circle></svg><span class=\"ylab\" style=\"top:166px\"><bdi dir=\"ltr\">0$</bdi></span><span class=\"ylab\" style=\"top:121px\"><bdi dir=\"ltr\">1000$</bdi></span><span class=\"ylab\" style=\"top:76px\"><bdi dir=\"ltr\">2000$</bdi></span><span class=\"ylab\" style=\"top:31px\"><bdi dir=\"ltr\">3000$</bdi></span><span class=\"xlab \" style=\"left:55.239130434782595px\"><bdi dir=\"ltr\">15</bdi></span><span class=\"xlab m\" style=\"left:111.78260869565217px\"><bdi dir=\"ltr\">Aug</bdi></span><span class=\"xlab \" style=\"left:158.34782608695653px\"><bdi dir=\"ltr\">15</bdi></span><span class=\"xlab m\" style=\"left:214.89130434782606px\"><bdi dir=\"ltr\">Sep</bdi></span><span class=\"xlab \" style=\"left:261.4565217391304px\"><bdi dir=\"ltr\">15</bdi></span></div></div>\n      <div class=\"ptabs tabs\"><div class=\"rowt\"><div class=\"t\">مفتوح <span class=\"cnt\" style=\"color:var(--sub)\"><bdi dir=\"ltr\">1</bdi></span></div><div class=\"t\">معلق</div><div class=\"t on\">مغلق <span class=\"cnt\"><bdi dir=\"ltr\">146</bdi></span></div></div>\n        <div class=\"ind\" style=\"left: 115px; width: 109px;\"></div></div>\n      <div class=\"olist\"><div class=\"order\">\n      <div class=\"l\"><span class=\"pair\" data-k=\"pair\" data-b=\"xau\" data-q=\"usd\" data-size=\"26\" style=\"height: 26px; width: 26px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:17.875px;height:17.875px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjRTZDNzg5Ii8+PHBhdGggZD0iTTI2IDE4aDEybDMgOUgyM3oiIGZpbGw9IiNBODc0MkEiLz48cGF0aCBkPSJNMjYuNiAxOS4yaDEwLjhsLjkgMi42SDI1Ljd6IiBmaWxsPSIjRDlBNzVBIiBvcGFjaXR5PSIuNTUiLz48cGF0aCBkPSJNMTYgMzFoMTJsMyA5SDEzeiIgZmlsbD0iI0E4NzQyQSIvPjxwYXRoIGQ9Ik0xNi42IDMyLjJoMTAuOGwuOSAyLjZIMTUuN3oiIGZpbGw9IiNEOUE3NUEiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik0zNiAzMWgxMmwzIDlIMzN6IiBmaWxsPSIjQTg3NDJBIi8+PHBhdGggZD0iTTM2LjYgMzIuMmgxMC44bC45IDIuNkgzNS43eiIgZmlsbD0iI0Q5QTc1QSIgb3BhY2l0eT0iLjU1Ii8+PC9nPjwvc3ZnPgo=\" style=\"width:17.875px;height:17.875px\"></span>\n        <div class=\"col\" style=\"align-items:flex-start\">\n          <div class=\"sym\"><span class=\"TB14 c-white\"><bdi dir=\"ltr\">XAUUSD</bdi></span><span class=\"badge tp\"><bdi dir=\"ltr\">TP 2</bdi></span></div>\n          <div class=\"det R12\"><span class=\"c-primary\"><bdi dir=\"ltr\">Buy 0.12 lot&nbsp;</bdi></span><span class=\"c-sub\"><bdi dir=\"ltr\">at 4,371.20</bdi></span></div>\n          \n        </div></div>\n      <div class=\"r\"><span class=\"R12\"><bdi dir=\"ltr\">$4,389.20</bdi></span><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$216.00</bdi></span></div></div></div><div class=\"home-ind\"></div></div>",
+  "connectTelegram": "<div class=\"app scr-connectTelegram modal kbd\" data-screen=\"connectTelegram\" data-keyboard=\"\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"parent\"></div>\n      <div class=\"sheet\"><svg class=\"ic back\" style=\"\" aria-hidden=\"true\"><use href=\"#i-back\" width=\"100%\" height=\"100%\"></use></svg>\n        <div class=\"body\">\n          <div class=\"ttl\">ربط تيليجرام<svg class=\"ic \" style=\"width:27px;height:27px\" aria-hidden=\"true\"><use href=\"#i-tg\" width=\"100%\" height=\"100%\"></use></svg></div>\n          <div class=\"subt\">أدخل رقم تيليجرام لربطه بالتطبيق.</div>\n          <div class=\"phrow\">\n            <div class=\"cc\"><span class=\"fl\"><bdi dir=\"ltr\">🇬🇧</bdi></span><b><bdi dir=\"ltr\">+44</bdi></b></div>\n            <div class=\"fld\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-phone\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">7700 900123</bdi></span><span class=\"caret\"></span></div>\n          </div>\n        </div>\n        <div class=\"cbtn btn-primary\">ربط</div>\n      </div><div class=\"kb\"><div class=\"keys\"><span><b><bdi dir=\"ltr\">1</bdi></b></span><span><b><bdi dir=\"ltr\">2</bdi></b><i><bdi dir=\"ltr\">ABC</bdi></i></span><span><b><bdi dir=\"ltr\">3</bdi></b><i><bdi dir=\"ltr\">DEF</bdi></i></span><span><b><bdi dir=\"ltr\">4</bdi></b><i><bdi dir=\"ltr\">GHI</bdi></i></span><span><b><bdi dir=\"ltr\">5</bdi></b><i><bdi dir=\"ltr\">JKL</bdi></i></span><span><b><bdi dir=\"ltr\">6</bdi></b><i><bdi dir=\"ltr\">MNO</bdi></i></span><span><b><bdi dir=\"ltr\">7</bdi></b><i><bdi dir=\"ltr\">PQRS</bdi></i></span><span><b><bdi dir=\"ltr\">8</bdi></b><i><bdi dir=\"ltr\">TUV</bdi></i></span><span><b><bdi dir=\"ltr\">9</bdi></b><i><bdi dir=\"ltr\">WXYZ</bdi></i></span><span><b><bdi dir=\"ltr\">.</bdi></b></span><span><b><bdi dir=\"ltr\">0</bdi></b></span><span class=\"del\"><svg viewBox=\"0 0 26 21\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8.2 1.5h14.3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.2L1.5 10.5z\"></path><path d=\"m12 6.5 8 8m0-8-8 8\"></path></svg></span></div><svg class=\"globe\" viewBox=\"0 0 26 26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"13\" cy=\"13\" r=\"11.5\"></circle><ellipse cx=\"13\" cy=\"13\" rx=\"5.2\" ry=\"11.5\"></ellipse><path d=\"M1.5 13h23M3.3 7h19.4M3.3 19h19.4M13 1.5v23\"></path></svg></div><div class=\"home-ind\"></div></div>",
+  "connectMT": "<div class=\"app scr-connectMT modal kbd\" data-screen=\"connectMT\" data-keyboard=\"\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"parent\"></div>\n      <div class=\"sheet\"><svg class=\"ic back\" style=\"\" aria-hidden=\"true\"><use href=\"#i-back\" width=\"100%\" height=\"100%\"></use></svg>\n        <div class=\"body\">\n          <div class=\"ttl\">ربط MT4/MT5<svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg></div>\n          <div class=\"subt\">اربط حساب MT4 أو MT5 لبدء تنفيذ الصفقات تلقائيًا من القنوات المحددة.</div>\n          <div class=\"plat\"><span class=\"TB14\" style=\"margin-inline-end:4px\">المنصة:</span><span class=\"pc on\"><bdi dir=\"ltr\">MT5</bdi></span><span class=\"pc\"><bdi dir=\"ltr\">MT4</bdi></span></div>\n          <div class=\"fld\" style=\"margin-top:16px\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">YourBroker-Live</bdi></span><svg class=\"ic end\" style=\"color:var(--sub)\" aria-hidden=\"true\"><use href=\"#i-chevDown\" width=\"100%\" height=\"100%\"></use></svg></div>\n          <div class=\"fld\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-hash\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">51234870</bdi></span><span class=\"caret\"></span></div>\n          <div class=\"fld\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-lock\" width=\"100%\" height=\"100%\"></use></svg><span class=\"dots\"><bdi dir=\"ltr\">••••••••••</bdi></span><svg class=\"ic end\" style=\"width:26px;height:26px;color:var(--sub)\" aria-hidden=\"true\"><use href=\"#i-eye\" width=\"100%\" height=\"100%\"></use></svg></div>\n        </div>\n        <div class=\"cbtn btn-primary\">ربط</div>\n      </div><div class=\"kb\"><div class=\"keys\"><span><b><bdi dir=\"ltr\">1</bdi></b></span><span><b><bdi dir=\"ltr\">2</bdi></b><i><bdi dir=\"ltr\">ABC</bdi></i></span><span><b><bdi dir=\"ltr\">3</bdi></b><i><bdi dir=\"ltr\">DEF</bdi></i></span><span><b><bdi dir=\"ltr\">4</bdi></b><i><bdi dir=\"ltr\">GHI</bdi></i></span><span><b><bdi dir=\"ltr\">5</bdi></b><i><bdi dir=\"ltr\">JKL</bdi></i></span><span><b><bdi dir=\"ltr\">6</bdi></b><i><bdi dir=\"ltr\">MNO</bdi></i></span><span><b><bdi dir=\"ltr\">7</bdi></b><i><bdi dir=\"ltr\">PQRS</bdi></i></span><span><b><bdi dir=\"ltr\">8</bdi></b><i><bdi dir=\"ltr\">TUV</bdi></i></span><span><b><bdi dir=\"ltr\">9</bdi></b><i><bdi dir=\"ltr\">WXYZ</bdi></i></span><span class=\"blank\"></span><span><b><bdi dir=\"ltr\">0</bdi></b></span><span class=\"del\"><svg viewBox=\"0 0 26 21\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8.2 1.5h14.3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.2L1.5 10.5z\"></path><path d=\"m12 6.5 8 8m0-8-8 8\"></path></svg></span></div><svg class=\"globe\" viewBox=\"0 0 26 26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"13\" cy=\"13\" r=\"11.5\"></circle><ellipse cx=\"13\" cy=\"13\" rx=\"5.2\" ry=\"11.5\"></ellipse><path d=\"M1.5 13h23M3.3 7h19.4M3.3 19h19.4M13 1.5v23\"></path></svg></div><div class=\"home-ind\"></div></div>",
+  "settings": "<div class=\"app\" dir=\"rtl\"><div data-k=\"sb\"><div class=\"sb\"><span class=\"time\" style=\"left:356px\"><bdi dir=\"ltr\">9:41</bdi></span><div class=\"island\"></div>\n      <svg class=\"ic\" style=\"position:absolute;left:110px;top:26.6px;width:18px;height:12px\" aria-hidden=\"true\"><use href=\"#i-cell\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:81px;top:25.8px;width:17.5px;height:13px\" aria-hidden=\"true\"><use href=\"#i-wifi\" width=\"100%\" height=\"100%\"></use></svg>\n      <svg class=\"ic\" style=\"position:absolute;left:42.5px;top:26.2px;width:29px;height:13px\" aria-hidden=\"true\"><use href=\"#i-battery\" width=\"100%\" height=\"100%\"></use></svg></div></div><div data-settings=\"\">\n      <div class=\"hdr\" style=\"top:38px\"><svg class=\"ic back\" style=\"width:38px;height:38px\" aria-hidden=\"true\"><use href=\"#i-back\" width=\"100%\" height=\"100%\"></use></svg><span class=\"title\" style=\"font-size:21px\">الإعدادات</span></div>\n      <div class=\"sv\"><div class=\"sc\">\n    <div class=\"section\" data-sec=\"symbols\">\n      <div class=\"sh\"><span class=\"TB16\">الرموز المسموحة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"symbols\"><span class=\"schip\"><span class=\"pair\" data-k=\"pair\" data-b=\"xau\" data-q=\"usd\" data-size=\"19\" style=\"height: 19px; width: 19px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:13.0625px;height:13.0625px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjRTZDNzg5Ii8+PHBhdGggZD0iTTI2IDE4aDEybDMgOUgyM3oiIGZpbGw9IiNBODc0MkEiLz48cGF0aCBkPSJNMjYuNiAxOS4yaDEwLjhsLjkgMi42SDI1Ljd6IiBmaWxsPSIjRDlBNzVBIiBvcGFjaXR5PSIuNTUiLz48cGF0aCBkPSJNMTYgMzFoMTJsMyA5SDEzeiIgZmlsbD0iI0E4NzQyQSIvPjxwYXRoIGQ9Ik0xNi42IDMyLjJoMTAuOGwuOSAyLjZIMTUuN3oiIGZpbGw9IiNEOUE3NUEiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik0zNiAzMWgxMmwzIDlIMzN6IiBmaWxsPSIjQTg3NDJBIi8+PHBhdGggZD0iTTM2LjYgMzIuMmgxMC44bC45IDIuNkgzNS43eiIgZmlsbD0iI0Q5QTc1QSIgb3BhY2l0eT0iLjU1Ii8+PC9nPjwvc3ZnPgo=\" style=\"width:13.0625px;height:13.0625px\"></span><span class=\"slbl\"><bdi dir=\"ltr\">XAU / USD</bdi></span><span class=\"rm\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-x\" width=\"100%\" height=\"100%\"></use></svg></span></span><span class=\"schip\"><span class=\"pair\" data-k=\"pair\" data-b=\"xag\" data-q=\"usd\" data-size=\"19\" style=\"height: 19px; width: 19px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:13.0625px;height:13.0625px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjRTNFNEU2Ii8+PHBhdGggZD0iTTI2IDE4aDEybDMgOUgyM3oiIGZpbGw9IiM4RjkxOTYiLz48cGF0aCBkPSJNMjYuNiAxOS4yaDEwLjhsLjkgMi42SDI1Ljd6IiBmaWxsPSIjQzRDNkNBIiBvcGFjaXR5PSIuNTUiLz48cGF0aCBkPSJNMTYgMzFoMTJsMyA5SDEzeiIgZmlsbD0iIzhGOTE5NiIvPjxwYXRoIGQ9Ik0xNi42IDMyLjJoMTAuOGwuOSAyLjZIMTUuN3oiIGZpbGw9IiNDNEM2Q0EiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik0zNiAzMWgxMmwzIDlIMzN6IiBmaWxsPSIjOEY5MTk2Ii8+PHBhdGggZD0iTTM2LjYgMzIuMmgxMC44bC45IDIuNkgzNS43eiIgZmlsbD0iI0M0QzZDQSIgb3BhY2l0eT0iLjU1Ii8+PC9nPjwvc3ZnPgo=\" style=\"width:13.0625px;height:13.0625px\"></span><span class=\"slbl\"><bdi dir=\"ltr\">XAG / USD</bdi></span><span class=\"rm\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-x\" width=\"100%\" height=\"100%\"></use></svg></span></span><span class=\"schip\"><span class=\"pair\" data-k=\"pair\" data-b=\"eur\" data-q=\"usd\" data-size=\"19\" style=\"height: 19px; width: 19px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:13.0625px;height:13.0625px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMDAzOUE2Ii8+PHBvbHlnb24gcG9pbnRzPSI1MS4wMCwyOC42MCA1MS44NCwzMC44NCA1NC4yMywzMC45NSA1Mi4zNiwzMi40NCA1My4wMCwzNC43NSA1MS4wMCwzMy40MyA0OS4wMCwzNC43NSA0OS42NCwzMi40NCA0Ny43NywzMC45NSA1MC4xNiwzMC44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iNDguNDUsMzguMTAgNDkuMjksNDAuMzQgNTEuNjksNDAuNDUgNDkuODEsNDEuOTQgNTAuNDUsNDQuMjUgNDguNDUsNDIuOTMgNDYuNDYsNDQuMjUgNDcuMTAsNDEuOTQgNDUuMjIsNDAuNDUgNDcuNjIsNDAuMzQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDQ1LjA1IDQyLjM0LDQ3LjMwIDQ0LjczLDQ3LjQwIDQyLjg2LDQ4LjkwIDQzLjUwLDUxLjIxIDQxLjUwLDQ5Ljg4IDM5LjUwLDUxLjIxIDQwLjE0LDQ4LjkwIDM4LjI3LDQ3LjQwIDQwLjY2LDQ3LjMwIiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIzMi4wMCw0Ny42MCAzMi44NCw0OS44NCAzNS4yMyw0OS45NSAzMy4zNiw1MS40NCAzNC4wMCw1My43NSAzMi4wMCw1Mi40MyAzMC4wMCw1My43NSAzMC42NCw1MS40NCAyOC43Nyw0OS45NSAzMS4xNiw0OS44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsNDUuMDUgMjMuMzQsNDcuMzAgMjUuNzMsNDcuNDAgMjMuODYsNDguOTAgMjQuNTAsNTEuMjEgMjIuNTAsNDkuODggMjAuNTAsNTEuMjEgMjEuMTQsNDguOTAgMTkuMjcsNDcuNDAgMjEuNjYsNDcuMzAiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjE1LjU1LDM4LjEwIDE2LjM4LDQwLjM0IDE4Ljc4LDQwLjQ1IDE2LjkwLDQxLjk0IDE3LjU0LDQ0LjI1IDE1LjU1LDQyLjkzIDEzLjU1LDQ0LjI1IDE0LjE5LDQxLjk0IDEyLjMxLDQwLjQ1IDE0LjcxLDQwLjM0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMy4wMCwyOC42MCAxMy44NCwzMC44NCAxNi4yMywzMC45NSAxNC4zNiwzMi40NCAxNS4wMCwzNC43NSAxMy4wMCwzMy40MyAxMS4wMCwzNC43NSAxMS42NCwzMi40NCA5Ljc3LDMwLjk1IDEyLjE2LDMwLjg0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxNS41NSwxOS4xMCAxNi4zOCwyMS4zNCAxOC43OCwyMS40NSAxNi45MCwyMi45NCAxNy41NCwyNS4yNSAxNS41NSwyMy45MyAxMy41NSwyNS4yNSAxNC4xOSwyMi45NCAxMi4zMSwyMS40NSAxNC43MSwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsMTIuMTUgMjMuMzQsMTQuMzkgMjUuNzMsMTQuNDkgMjMuODYsMTUuOTkgMjQuNTAsMTguMzAgMjIuNTAsMTYuOTcgMjAuNTAsMTguMzAgMjEuMTQsMTUuOTkgMTkuMjcsMTQuNDkgMjEuNjYsMTQuMzkiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjMyLjAwLDkuNjAgMzIuODQsMTEuODQgMzUuMjMsMTEuOTUgMzMuMzYsMTMuNDQgMzQuMDAsMTUuNzUgMzIuMDAsMTQuNDMgMzAuMDAsMTUuNzUgMzAuNjQsMTMuNDQgMjguNzcsMTEuOTUgMzEuMTYsMTEuODQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDEyLjE1IDQyLjM0LDE0LjM5IDQ0LjczLDE0LjQ5IDQyLjg2LDE1Ljk5IDQzLjUwLDE4LjMwIDQxLjUwLDE2Ljk3IDM5LjUwLDE4LjMwIDQwLjE0LDE1Ljk5IDM4LjI3LDE0LjQ5IDQwLjY2LDE0LjM5IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSI0OC40NSwxOS4xMCA0OS4yOSwyMS4zNCA1MS42OSwyMS40NSA0OS44MSwyMi45NCA1MC40NSwyNS4yNSA0OC40NSwyMy45MyA0Ni40NiwyNS4yNSA0Ny4xMCwyMi45NCA0NS4yMiwyMS40NSA0Ny42MiwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjwvZz48L3N2Zz4K\" style=\"width:13.0625px;height:13.0625px\"></span><span class=\"slbl\"><bdi dir=\"ltr\">EUR / USD</bdi></span><span class=\"rm\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-x\" width=\"100%\" height=\"100%\"></use></svg></span></span><span class=\"schip\"><span class=\"pair\" data-k=\"pair\" data-b=\"gbp\" data-q=\"usd\" data-size=\"19\" style=\"height: 19px; width: 19px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:13.0625px;height:13.0625px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMDA1MkI0Ii8+PHBhdGggZD0iTTAgMCA2NCA2NE02NCAwIDAgNjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMyIvPjxwYXRoIGQ9Ik0wIDAgNjQgNjRNNjQgMCAwIDY0IiBzdHJva2U9IiNEODAwMjciIHN0cm9rZS13aWR0aD0iNC41Ii8+PHBhdGggZD0iTTMyIDBWNjRNMCAzMkg2NCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE4Ii8+PHBhdGggZD0iTTMyIDBWNjRNMCAzMkg2NCIgc3Ryb2tlPSIjRDgwMDI3IiBzdHJva2Utd2lkdGg9IjEwIi8+PC9nPjwvc3ZnPgo=\" style=\"width:13.0625px;height:13.0625px\"></span><span class=\"slbl\"><bdi dir=\"ltr\">GBP / USD</bdi></span><span class=\"rm\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-x\" width=\"100%\" height=\"100%\"></use></svg></span></span><span class=\"addsym\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div>\n    </div>\n    <div class=\"section\" data-sec=\"limits\">\n      <div class=\"sh\"><span class=\"TB16\">حدود التداول</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">الحد الأقصى للصفقات النشطة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">4</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div>\n      <div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">الحد الأقصى للصفقات يوميًا</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">9</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div>\n      <div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">مهلة الإشارة المكررة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">5</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"risk\">\n      <div class=\"sh\"><span class=\"TB16\">المخاطر وحجم المركز</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOff\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">حجم عقد ثابت</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOn\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">سعر ثابت</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"input sin\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">12</bdi></span></div></div>\n      <div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOff\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">نسبة من رأس المال</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">الحد الأقصى لحجم العقد</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn dis\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">0.01</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div>\n      <div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">الحد الأقصى لمسافة وقف الخسارة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">100</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">استخدام الحد الأدنى لحجم العقد لدى الوسيط</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-uncheckbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">رفض عندما يكون وقف الخسارة أكبر من الهدف الأول</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"opts\"><div class=\"sh\"><span class=\"SB12 c-sub\">تقريب حجم العقد</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div><div class=\"chips\"><span class=\"chip on\">تقريب لأسفل (أكثر أمانًا)</span><span class=\"chip \">تقريب لأقرب قيمة</span><span class=\"chip \">تقريب لأعلى (مخاطرة أعلى)</span></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"incomplete\">\n      <div class=\"sh\"><span class=\"TB16\">الإشارات غير المكتملة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">السماح بالإشارات المعاد توجيهها</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-uncheckbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">السماح بتوسيع وقف الخسارة من المزود</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">السماح بالصفقات بدون وقف خسارة/جني أرباح</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"nstep\" style=\"margin-top:0\"><div class=\"sh\"><span class=\"SB12 c-sub\">مسافة وقف الخسارة (نقاط)</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">200</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"away\">\n      <div class=\"sh\"><span class=\"TB16\">عند ابتعاد السعر</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-uncheckbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">وضع أمر معلق عند سعر الدخول الأصلي</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"subsec\"><div class=\"sh\"><span class=\"TB16\">هامش تحمل الدخول</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n        <div class=\"opts\"><div class=\"sh\"><span class=\"SB12 c-sub\">نمط هامش التحمل</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div><div class=\"chips\"><span class=\"chip on\">نقطة سعر واحدة من الوسيط</span><span class=\"chip \">ضمن نقاط المتداول</span></div></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"breakeven\">\n      <div class=\"sh\"><span class=\"TB16\">التعادل</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">تفعيل التعادل</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOn\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">بناءً على تحقيق هدف الربح</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"chips\"><span class=\"chip on\"><bdi dir=\"ltr\">TP1</bdi></span><span class=\"chip \"><bdi dir=\"ltr\">TP2</bdi></span><span class=\"chip \"><bdi dir=\"ltr\">TP3</bdi></span></div></div><div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOff\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">نقاط ثابتة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"trailing\">\n      <div class=\"sh\"><span class=\"TB16\">وقف الخسارة المتحرك</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt cb\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">تفعيل وقف الخسارة المتحرك</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOff\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">اتباع مستويات هدف الربح</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOn\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">التدرج بالنقاط</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div><div class=\"kids\"><div class=\"nstep\" style=\"margin-top:0\"><div class=\"sh\"><span class=\"SB12 c-sub\">محفز تحرك السعر (نقاط)</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">20</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div><div class=\"nstep\"><div class=\"sh\"><span class=\"SB12 c-sub\">مقدار نقل وقف الخسارة (نقاط)</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"stepper\"><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-minus\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"val\"><bdi dir=\"ltr\">11</bdi></span><span class=\"btn \"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-plus\" width=\"100%\" height=\"100%\"></use></svg></span></div></div></div></div>\n    </div>\n    <div class=\"section\" data-sec=\"tp\">\n      <div class=\"sh\"><span class=\"TB16\">مستويات هدف الربح</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOn\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">استخدام جميع مستويات هدف الربح</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n      <div class=\"ropt\"><svg class=\"ic ctl\" style=\"\" aria-hidden=\"true\"><use href=\"#i-radioOff\" width=\"100%\" height=\"100%\"></use></svg><div class=\"sh\"><span class=\"SB12 c-sub\">استخدام مستويات هدف ربح محددة</span><svg class=\"ic info\" style=\"\" aria-hidden=\"true\"><use href=\"#i-info\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n    </div></div></div>\n      <div class=\"actions\"><div class=\"btn-primary\">حفظ</div></div></div><div class=\"home-ind\"></div></div>"
+ },
+ "cards": {
+  "notifExecuted": {
+   "html": "<div class=\"notif\" style=\"left:18px;top:328px;width:404px\">\n    <div class=\"ai\"></div>\n    <div class=\"nt\">\n      <div class=\"h\"><b>تم تنفيذ الأمر</b><span>الآن</span></div>\n      <div class=\"bd\">XAUUSD · شراء 0.12 لوت عند 4,412.50<br>من قناة Aurum Gold Signals</div>\n    </div>\n  </div>",
+   "w": 404,
+   "h": 87
+  },
+  "zinTelegram": {
+   "html": "<div class=\"pop zin\" style=\"left:22px;top:174px;width:396px\">\n    <div class=\"zrow\"><div class=\"zcc\"><span class=\"fl\"><bdi dir=\"ltr\">🇬🇧</bdi></span><b><bdi dir=\"ltr\">+44</bdi></b></div><div class=\"zfld on\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-phone\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">7700 900123</bdi></span><span class=\"zcaret\"></span></div></div>\n  </div>",
+   "w": 396,
+   "h": 88
+  },
+  "picker": {
+   "html": "<div class=\"pop picker\">\n    <div class=\"ph\"><svg class=\"ic \" style=\"width:21px;height:21px\" aria-hidden=\"true\"><use href=\"#i-tg\" width=\"100%\" height=\"100%\"></use></svg>إضافة من تيليجرام<span>3 قنوات</span></div>\n    <div style=\"margin-top:8px\">\n      <div class=\"prow\"><span data-k=\"av\" data-kind=\"sterling\" data-size=\"32\" class=\"av\" style=\"width: 32px; height: 32px; background: linear-gradient(140deg, rgb(255, 138, 138) 0%, rgb(217, 48, 79) 50%, rgb(110, 16, 48) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\"><text x=\"12\" y=\"18.2\" text-anchor=\"middle\" font-family=\"Aeonik\" font-weight=\"700\" font-size=\"17\" fill=\"#fff\">£</text></svg></span><div><b><bdi dir=\"ltr\">Sterling Pips Club</bdi></b><small>• 6,904 أعضاء</small></div><svg class=\"ic cb\" style=\"\" aria-hidden=\"true\"><use href=\"#i-uncheckbox\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"prow sel\"><span data-k=\"av\" data-kind=\"bullion\" data-size=\"32\" class=\"av\" style=\"width: 32px; height: 32px; background: linear-gradient(140deg, rgb(255, 224, 138) 0%, rgb(240, 169, 43) 48%, rgb(138, 82, 8) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#5A3A08\" stroke-width=\"1.8\"><ellipse cx=\"12\" cy=\"7.5\" rx=\"6.5\" ry=\"2.6\"></ellipse><path d=\"M5.5 7.5v4.5c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6V7.5M5.5 12v4.5c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6V12\"></path></svg></span><div><b><bdi dir=\"ltr\">Bullion Daily</bdi></b><small>• 21,318 أعضاء</small></div><svg class=\"ic cb\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkbox\" width=\"100%\" height=\"100%\"></use></svg></div>\n      <div class=\"prow\"><span data-k=\"av\" data-kind=\"orbit\" data-size=\"32\" class=\"av\" style=\"width: 32px; height: 32px; background: linear-gradient(140deg, rgb(126, 235, 255) 0%, rgb(35, 151, 214) 50%, rgb(12, 63, 107) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.7\"><circle cx=\"12\" cy=\"12\" r=\"3.6\" fill=\"#fff\" stroke=\"none\"></circle><ellipse cx=\"12\" cy=\"12\" rx=\"9.2\" ry=\"4.2\" transform=\"rotate(-28 12 12)\"></ellipse></svg></span><div><b><bdi dir=\"ltr\">Orbit FX Signals</bdi></b><small>• 2,145 أعضاء</small></div><svg class=\"ic cb\" style=\"\" aria-hidden=\"true\"><use href=\"#i-uncheckbox\" width=\"100%\" height=\"100%\"></use></svg></div>\n    </div>\n    <div class=\"go\">اختيار</div>\n  </div>",
+   "w": 278,
+   "h": 253
+  },
+  "zinMT": {
+   "html": "<div class=\"pop zin\" style=\"left:22px;top:228px;width:396px\">\n    <div class=\"zrow\"><div class=\"zfld\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-server\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">YourBroker-Live</bdi></span><svg class=\"ic end\" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg></div></div>\n    <div class=\"zrow\"><div class=\"zfld on\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-hash\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">51234870</bdi></span><span class=\"zcaret\"></span></div></div>\n    <div class=\"zenc\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-lock\" width=\"100%\" height=\"100%\"></use></svg>تُشفَّر بيانات الدخول قبل أن تغادر هاتفك</div>\n  </div>",
+   "w": 396,
+   "h": 187
+  },
+  "calc": {
+   "html": "<div class=\"pop calc\">\n    <div class=\"cz-h\"><span class=\"cz-i\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><rect x=\"4\" y=\"2.5\" width=\"16\" height=\"19\" rx=\"3\"></rect><path d=\"M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16.5h.01M12 16.5h.01M16 16.5h.01\"></path></svg></span>\n      <b>حاسبة حجم العقد</b><span class=\"cz-p\"><span class=\"pair\" data-k=\"pair\" data-b=\"eur\" data-q=\"usd\" data-size=\"15\" style=\"height: 15px; width: 15px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:10.3125px;height:10.3125px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMDAzOUE2Ii8+PHBvbHlnb24gcG9pbnRzPSI1MS4wMCwyOC42MCA1MS44NCwzMC44NCA1NC4yMywzMC45NSA1Mi4zNiwzMi40NCA1My4wMCwzNC43NSA1MS4wMCwzMy40MyA0OS4wMCwzNC43NSA0OS42NCwzMi40NCA0Ny43NywzMC45NSA1MC4xNiwzMC44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iNDguNDUsMzguMTAgNDkuMjksNDAuMzQgNTEuNjksNDAuNDUgNDkuODEsNDEuOTQgNTAuNDUsNDQuMjUgNDguNDUsNDIuOTMgNDYuNDYsNDQuMjUgNDcuMTAsNDEuOTQgNDUuMjIsNDAuNDUgNDcuNjIsNDAuMzQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDQ1LjA1IDQyLjM0LDQ3LjMwIDQ0LjczLDQ3LjQwIDQyLjg2LDQ4LjkwIDQzLjUwLDUxLjIxIDQxLjUwLDQ5Ljg4IDM5LjUwLDUxLjIxIDQwLjE0LDQ4LjkwIDM4LjI3LDQ3LjQwIDQwLjY2LDQ3LjMwIiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIzMi4wMCw0Ny42MCAzMi44NCw0OS44NCAzNS4yMyw0OS45NSAzMy4zNiw1MS40NCAzNC4wMCw1My43NSAzMi4wMCw1Mi40MyAzMC4wMCw1My43NSAzMC42NCw1MS40NCAyOC43Nyw0OS45NSAzMS4xNiw0OS44NCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsNDUuMDUgMjMuMzQsNDcuMzAgMjUuNzMsNDcuNDAgMjMuODYsNDguOTAgMjQuNTAsNTEuMjEgMjIuNTAsNDkuODggMjAuNTAsNTEuMjEgMjEuMTQsNDguOTAgMTkuMjcsNDcuNDAgMjEuNjYsNDcuMzAiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjE1LjU1LDM4LjEwIDE2LjM4LDQwLjM0IDE4Ljc4LDQwLjQ1IDE2LjkwLDQxLjk0IDE3LjU0LDQ0LjI1IDE1LjU1LDQyLjkzIDEzLjU1LDQ0LjI1IDE0LjE5LDQxLjk0IDEyLjMxLDQwLjQ1IDE0LjcxLDQwLjM0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMy4wMCwyOC42MCAxMy44NCwzMC44NCAxNi4yMywzMC45NSAxNC4zNiwzMi40NCAxNS4wMCwzNC43NSAxMy4wMCwzMy40MyAxMS4wMCwzNC43NSAxMS42NCwzMi40NCA5Ljc3LDMwLjk1IDEyLjE2LDMwLjg0IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSIxNS41NSwxOS4xMCAxNi4zOCwyMS4zNCAxOC43OCwyMS40NSAxNi45MCwyMi45NCAxNy41NCwyNS4yNSAxNS41NSwyMy45MyAxMy41NSwyNS4yNSAxNC4xOSwyMi45NCAxMi4zMSwyMS40NSAxNC43MSwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjxwb2x5Z29uIHBvaW50cz0iMjIuNTAsMTIuMTUgMjMuMzQsMTQuMzkgMjUuNzMsMTQuNDkgMjMuODYsMTUuOTkgMjQuNTAsMTguMzAgMjIuNTAsMTYuOTcgMjAuNTAsMTguMzAgMjEuMTQsMTUuOTkgMTkuMjcsMTQuNDkgMjEuNjYsMTQuMzkiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjMyLjAwLDkuNjAgMzIuODQsMTEuODQgMzUuMjMsMTEuOTUgMzMuMzYsMTMuNDQgMzQuMDAsMTUuNzUgMzIuMDAsMTQuNDMgMzAuMDAsMTUuNzUgMzAuNjQsMTMuNDQgMjguNzcsMTEuOTUgMzEuMTYsMTEuODQiIGZpbGw9IiNGRkRBNDQiLz48cG9seWdvbiBwb2ludHM9IjQxLjUwLDEyLjE1IDQyLjM0LDE0LjM5IDQ0LjczLDE0LjQ5IDQyLjg2LDE1Ljk5IDQzLjUwLDE4LjMwIDQxLjUwLDE2Ljk3IDM5LjUwLDE4LjMwIDQwLjE0LDE1Ljk5IDM4LjI3LDE0LjQ5IDQwLjY2LDE0LjM5IiBmaWxsPSIjRkZEQTQ0Ii8+PHBvbHlnb24gcG9pbnRzPSI0OC40NSwxOS4xMCA0OS4yOSwyMS4zNCA1MS42OSwyMS40NSA0OS44MSwyMi45NCA1MC40NSwyNS4yNSA0OC40NSwyMy45MyA0Ni40NiwyNS4yNSA0Ny4xMCwyMi45NCA0NS4yMiwyMS40NSA0Ny42MiwyMS4zNCIgZmlsbD0iI0ZGREE0NCIvPjwvZz48L3N2Zz4K\" style=\"width:10.3125px;height:10.3125px\"></span><bdi dir=\"ltr\">EURUSD</bdi></span></div>\n    <div class=\"cz-eq\">\n      <div class=\"cz-t r1\"><small>المخاطرة</small><b><bdi dir=\"ltr\">$12.00</bdi></b><span>سعر ثابت</span></div><i class=\"cz-op\"><bdi dir=\"ltr\">÷</bdi></i>\n      <div class=\"cz-t r2\"><small>الخسارة لكل عقد</small><b><bdi dir=\"ltr\">$140.00</bdi></b><span>14 نقطة × <bdi>$10</bdi></span></div><i class=\"cz-op\"><bdi dir=\"ltr\">=</bdi></i>\n      <div class=\"cz-t res\"><small>حجم العقد</small><b><bdi dir=\"ltr\">0.08</bdi><i>لوت</i></b><span>تقريب لأسفل</span></div>\n    </div>\n  </div>",
+   "w": 300,
+   "h": 97
+  },
+  "notifBreakeven": {
+   "html": "<div class=\"notif\" style=\"left:18px;top:30px;width:404px\">\n    <div class=\"ai\"></div>\n    <div class=\"nt\">\n      <div class=\"h\"><b>التعادل</b><span>الآن</span></div>\n      <div class=\"bd\">تحقق TP1 على XAUUSD. نُقل وقف الخسارة إلى سعر الدخول 4,412.50.</div>\n    </div>\n  </div>",
+   "w": 404,
+   "h": 87
+  },
+  "winloss": {
+   "html": "<div class=\"pop wl\">\n    <span class=\"k\">نسبة النجاح</span>\n    <div class=\"row2\">\n      <div class=\"donut\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 62 62\">\n        <circle cx=\"31\" cy=\"31\" r=\"25\" fill=\"none\" stroke=\"#E00000\" stroke-opacity=\".85\" stroke-width=\"8\"></circle>\n        <circle cx=\"31\" cy=\"31\" r=\"25\" fill=\"none\" stroke=\"#26BF61\" stroke-width=\"8\" stroke-dasharray=\"105.3 157.1\" transform=\"rotate(-90 31 31)\"></circle>\n      </svg><b><bdi dir=\"ltr\">67%</bdi></b></div>\n      <div class=\"lg\"><div><i style=\"background:#26BF61\"></i><b><bdi dir=\"ltr\">98</bdi></b> رابحة</div><div><i style=\"background:#E00000\"></i><b><bdi dir=\"ltr\">48</bdi></b> خاسرة</div></div>\n    </div>\n  </div>",
+   "w": 184,
+   "h": 123
+  },
+  "zinTelegramPrivacy": {
+   "html": "<div class=\"pop zin\" style=\"left:22px;top:240px;width:396px\">\n          <div class=\"zrow\"><div class=\"zcc\"><span class=\"fl\"><bdi dir=\"ltr\">🇬🇧</bdi></span><b><bdi dir=\"ltr\">+44</bdi></b></div><div class=\"zfld on\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-phone\" width=\"100%\" height=\"100%\"></use></svg><span><bdi dir=\"ltr\">7700 900123</bdi></span><span class=\"zcaret\"></span></div></div>\n          <div class=\"zenc\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-lock\" width=\"100%\" height=\"100%\"></use></svg>نستخدم رقمك لتسجيل الدخول إلى تيليجرام فقط</div>\n        </div>",
+   "w": 396,
+   "h": 115
+  },
+  "channelRow": {
+   "html": "<div class=\"pop zoom\" style=\"left:8px;top:224px;width:424px\">\n          <div class=\"ch\"><span data-k=\"av\" data-kind=\"northline\" data-size=\"47\" class=\"av\" style=\"width: 47px; height: 47px; background: linear-gradient(140deg, rgb(74, 140, 255) 0%, rgb(26, 85, 214) 50%, rgb(13, 44, 122) 100%); box-shadow: rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset;\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 17 9 11.5l3.5 3L20 7\"></path><path d=\"M14.6 7H20v5.4\"></path></svg></span>\n            <div class=\"tt\"><span class=\"name\"><bdi dir=\"ltr\">Northline FX</bdi></span><div class=\"meta\"><span class=\"R12 c-sub\">• 8,315 أعضاء</span>\n            <span class=\"pill\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$1,912.40</bdi></span></div></div><span class=\"switch on\"></span></div>\n        </div>",
+   "w": 424,
+   "h": 95
+  },
+  "breakeven": {
+   "html": "<div class=\"pop zoom\" style=\"left:8px;top:330px;width:424px\">\n          <div class=\"zh\"><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg>التعادل<span>الآن</span></div>\n          <div class=\"order\">\n      <div class=\"l\"><span class=\"pair\" data-k=\"pair\" data-b=\"xau\" data-q=\"usd\" data-size=\"26\" style=\"height: 26px; width: 26px;\"><img class=\"q\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3QgeT0iMC4wMDAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjQuOTIzIiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI5Ljg0NiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iMTQuNzY5IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSIxOS42OTIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjI0LjYxNSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iMjkuNTM4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB5PSIzNC40NjIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHk9IjM5LjM4NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRDgwMDI3Ii8+PHJlY3QgeT0iNDQuMzA4IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB5PSI0OS4yMzEiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0LjkyMyIgZmlsbD0iI0Q4MDAyNyIvPjxyZWN0IHk9IjU0LjE1NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQuOTIzIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeT0iNTkuMDc3IiB3aWR0aD0iNjQiIGhlaWdodD0iNC45MjMiIGZpbGw9IiNEODAwMjciLz48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMzQuNDYyIiBmaWxsPSIjMDA1MkI0Ii8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjIuMjAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMi4yMCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSI2LjA4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjkuOTciIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iOS45NyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjUuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEwLjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNS4xMCIgY3k9IjEzLjg1IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjAuMTAiIGN5PSIxMy44NSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI1LjEwIiBjeT0iMTMuODUiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI3LjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMi42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTcuNjAiIGN5PSIxNy43MyIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIyLjYwIiBjeT0iMTcuNzMiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNy42MCIgY3k9IjE3LjczIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNS4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTAuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE1LjEwIiBjeT0iMjEuNjEiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMC4xMCIgY3k9IjIxLjYxIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuMTAiIGN5PSIyMS42MSIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjcuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyLjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxNy42MCIgY3k9IjI1LjUwIiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjIuNjAiIGN5PSIyNS41MCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjI3LjYwIiBjeT0iMjUuNTAiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI1LjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIxMC4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTUuMTAiIGN5PSIyOS4zOCIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIwLjEwIiBjeT0iMjkuMzgiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyNS4xMCIgY3k9IjI5LjM4IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iNy42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMTIuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE3LjYwIiBjeT0iMzMuMjYiIHI9IjEuMDUiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIyMi42MCIgY3k9IjMzLjI2IiByPSIxLjA1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjcuNjAiIGN5PSIzMy4yNiIgcj0iMS4wNSIgZmlsbD0iI0ZGRkZGRiIvPjwvZz48L3N2Zz4K\" style=\"width:17.875px;height:17.875px\"><img class=\"b\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjRTZDNzg5Ii8+PHBhdGggZD0iTTI2IDE4aDEybDMgOUgyM3oiIGZpbGw9IiNBODc0MkEiLz48cGF0aCBkPSJNMjYuNiAxOS4yaDEwLjhsLjkgMi42SDI1Ljd6IiBmaWxsPSIjRDlBNzVBIiBvcGFjaXR5PSIuNTUiLz48cGF0aCBkPSJNMTYgMzFoMTJsMyA5SDEzeiIgZmlsbD0iI0E4NzQyQSIvPjxwYXRoIGQ9Ik0xNi42IDMyLjJoMTAuOGwuOSAyLjZIMTUuN3oiIGZpbGw9IiNEOUE3NUEiIG9wYWNpdHk9Ii41NSIvPjxwYXRoIGQ9Ik0zNiAzMWgxMmwzIDlIMzN6IiBmaWxsPSIjQTg3NDJBIi8+PHBhdGggZD0iTTM2LjYgMzIuMmgxMC44bC45IDIuNkgzNS43eiIgZmlsbD0iI0Q5QTc1QSIgb3BhY2l0eT0iLjU1Ii8+PC9nPjwvc3ZnPgo=\" style=\"width:17.875px;height:17.875px\"></span>\n        <div class=\"col\" style=\"align-items:flex-start\">\n          <div class=\"sym\"><span class=\"TB14 c-white\"><bdi dir=\"ltr\">XAUUSD</bdi></span><span class=\"badge be\"><bdi dir=\"ltr\">Break Even</bdi></span></div>\n          <div class=\"det R12\"><span class=\"c-primary\"><bdi dir=\"ltr\">Buy 0.12 lot&nbsp;</bdi></span><span class=\"c-sub\"><bdi dir=\"ltr\">at 4,412.50</bdi></span></div>\n          <div class=\"tps\"><span class=\"tp hit\"><bdi dir=\"ltr\">TP1 4,418</bdi><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"tp hit\"><bdi dir=\"ltr\">TP2 4,430</bdi><svg class=\"ic \" style=\"\" aria-hidden=\"true\"><use href=\"#i-checkC\" width=\"100%\" height=\"100%\"></use></svg></span><span class=\"tp \"><bdi dir=\"ltr\">TP3 4,445</bdi></span></div>\n        </div></div>\n      <div class=\"r\"><span class=\"R12\"><bdi dir=\"ltr\">$4,436.10</bdi></span><span class=\"pnl R12\"><svg class=\"ic \" style=\"width:17px;height:17px\" aria-hidden=\"true\"><use href=\"#i-trendUp\" width=\"100%\" height=\"100%\"></use></svg><bdi dir=\"ltr\">+$283.20</bdi></span></div></div>\n        </div>",
+   "w": 424,
+   "h": 158
+  }
+ },
+ "settings": {
+  "sections": {
+   "symbols": 106,
+   "limits": 298,
+   "risk": 645,
+   "incomplete": 1270,
+   "away": 1542,
+   "breakeven": 1786,
+   "trailing": 2009,
+   "tp": 2360
+  },
+  "height": 2526
+ },
+ "rects": {
+  "home": {
+   ".home-hdr": [
+    [
+     0,
+     62,
+     440,
+     67
+    ]
+   ],
+   ".overview": [
+    [
+     0,
+     148,
+     440,
+     223
+    ]
+   ],
+   ".stats": [
+    [
+     0,
+     253,
+     440,
+     118
+    ]
+   ],
+   ".stat": [
+    [
+     226,
+     253,
+     195,
+     118
+    ],
+    [
+     19,
+     253,
+     195,
+     118
+    ]
+   ],
+   ".plan": [
+    [
+     18.8,
+     390,
+     402.5,
+     102
+    ]
+   ],
+   ".tabs": [
+    [
+     0,
+     494,
+     440,
+     49
+    ]
+   ],
+   ".sec-h": [
+    [
+     19,
+     557,
+     402,
+     24
+    ],
+    [
+     19,
+     710,
+     402,
+     24
+    ]
+   ],
+   ".order": [
+    [
+     19,
+     590,
+     402,
+     104
+    ],
+    [
+     19,
+     743,
+     402,
+     104
+    ]
+   ]
+  },
+  "channels": {
+   ".ch": [
+    [
+     19,
+     119,
+     402,
+     85
+    ],
+    [
+     19,
+     204,
+     402,
+     85
+    ],
+    [
+     19,
+     289,
+     402,
+     85
+    ],
+    [
+     19,
+     374,
+     402,
+     85
+    ],
+    [
+     19,
+     459,
+     402,
+     85
+    ]
+   ],
+   ".switch": [
+    [
+     19,
+     147,
+     63,
+     28
+    ],
+    [
+     19,
+     232,
+     63,
+     28
+    ],
+    [
+     19,
+     317,
+     63,
+     28
+    ],
+    [
+     19,
+     402,
+     63,
+     28
+    ],
+    [
+     19,
+     487.5,
+     63,
+     28
+    ]
+   ]
+  },
+  "profile": {},
+  "connectTelegram": {
+   ".phrow": [
+    [
+     19,
+     230.4,
+     402,
+     59
+    ]
+   ],
+   ".cbtn": [
+    [
+     19,
+     560,
+     402,
+     59
+    ]
+   ],
+   ".ttl": [
+    [
+     19,
+     144,
+     402,
+     33.6
+    ]
+   ]
+  },
+  "connectMT": {
+   ".plat": [
+    [
+     19,
+     251.2,
+     402,
+     34
+    ]
+   ],
+   ".plat .pc": [
+    [
+     272.6,
+     251.2,
+     81,
+     34
+    ],
+    [
+     182.6,
+     251.2,
+     81,
+     34
+    ]
+   ],
+   ".fld": [
+    [
+     19,
+     301.2,
+     402,
+     59
+    ],
+    [
+     19,
+     375.2,
+     402,
+     59
+    ],
+    [
+     19,
+     449.2,
+     402,
+     59
+    ]
+   ],
+   ".cbtn": [
+    [
+     19,
+     560,
+     402,
+     59
+    ]
+   ],
+   ".ttl": [
+    [
+     19,
+     144,
+     402,
+     33.6
+    ]
+   ]
+  },
+  "settings": {
+   ".symbols": [
+    [
+     19,
+     174,
+     402,
+     99
+    ]
+   ],
+   ".schip": [
+    [
+     300.8,
+     174,
+     120.2,
+     45
+    ],
+    [
+     171.7,
+     174,
+     120.1,
+     45
+    ],
+    [
+     43.8,
+     174,
+     119,
+     45
+    ],
+    [
+     301.4,
+     228,
+     119.6,
+     45
+    ]
+   ],
+   ".addsym": [
+    [
+     221.4,
+     228,
+     71,
+     45
+    ]
+   ],
+   ".nstep": [
+    [
+     19,
+     366,
+     402,
+     72
+    ],
+    [
+     19,
+     457,
+     402,
+     72
+    ],
+    [
+     19,
+     548,
+     402,
+     72
+    ],
+    [
+     19,
+     883,
+     402,
+     72
+    ],
+    [
+     19,
+     974,
+     402,
+     72
+    ],
+    [
+     19,
+     1445,
+     371,
+     72
+    ],
+    [
+     19,
+     2172,
+     340,
+     72
+    ],
+    [
+     19,
+     2263,
+     340,
+     72
+    ]
+   ],
+   ".stepper .btn": [
+    [
+     376,
+     393,
+     45,
+     45
+    ],
+    [
+     149,
+     393,
+     45,
+     45
+    ],
+    [
+     376,
+     484,
+     45,
+     45
+    ],
+    [
+     149,
+     484,
+     45,
+     45
+    ],
+    [
+     376,
+     575,
+     45,
+     45
+    ],
+    [
+     149,
+     575,
+     45,
+     45
+    ],
+    [
+     376,
+     910,
+     45,
+     45
+    ],
+    [
+     149,
+     910,
+     45,
+     45
+    ],
+    [
+     376,
+     1001,
+     45,
+     45
+    ],
+    [
+     149,
+     1001,
+     45,
+     45
+    ],
+    [
+     345,
+     1472,
+     45,
+     45
+    ],
+    [
+     118,
+     1472,
+     45,
+     45
+    ],
+    [
+     314,
+     2199,
+     45,
+     45
+    ],
+    [
+     87,
+     2199,
+     45,
+     45
+    ],
+    [
+     314,
+     2290,
+     45,
+     45
+    ],
+    [
+     87,
+     2290,
+     45,
+     45
+    ]
+   ],
+   ".ropt": [
+    [
+     19,
+     708,
+     402,
+     19
+    ],
+    [
+     19,
+     741,
+     402,
+     19
+    ],
+    [
+     19,
+     845,
+     402,
+     19
+    ],
+    [
+     19,
+     1065,
+     402,
+     19
+    ],
+    [
+     19,
+     1103,
+     402,
+     19
+    ],
+    [
+     19,
+     1338,
+     402,
+     19
+    ],
+    [
+     19,
+     1376,
+     402,
+     19
+    ],
+    [
+     19,
+     1414,
+     402,
+     19
+    ],
+    [
+     19,
+     1610,
+     402,
+     19
+    ],
+    [
+     19,
+     1854,
+     402,
+     19
+    ],
+    [
+     19,
+     1885,
+     371,
+     19
+    ],
+    [
+     19,
+     1965,
+     371,
+     19
+    ],
+    [
+     19,
+     2077,
+     402,
+     19
+    ],
+    [
+     19,
+     2108,
+     371,
+     19
+    ],
+    [
+     19,
+     2141,
+     371,
+     19
+    ],
+    [
+     19,
+     2423,
+     402,
+     19
+    ],
+    [
+     19,
+     2456,
+     402,
+     19
+    ]
+   ],
+   ".input": [
+    [
+     179,
+     772,
+     211,
+     59
+    ]
+   ],
+   ".chips": [
+    [
+     19,
+     1168,
+     402,
+     77
+    ],
+    [
+     19,
+     1726,
+     402,
+     35
+    ],
+    [
+     19,
+     1916,
+     340,
+     35
+    ]
+   ]
+  }
+ }
+}

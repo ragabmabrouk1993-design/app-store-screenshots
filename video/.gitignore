@@ -1,0 +1,10 @@
+node_modules/
+# Aeonik is a paid font: scripts/snapshot.mjs copies it here from your machine; it is never committed (see ../fonts)
+public/fonts/
+# the music, effects and final mix are rebuilt by npm run audio (the voice clips in audio/vo/ and audio/vo-ar/ are kept)
+audio/stems/
+audio/stems-ar/
+# every take scripts/voice-ar.mjs rendered, for choosing another by ear
+audio/vo-ar/takes/
+public/audio/
+out/

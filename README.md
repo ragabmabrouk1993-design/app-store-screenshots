@@ -207,3 +207,80 @@ The pages are `src/fb-*.html`, styled by `src/fb.css`. The committed PNGs were r
   - Older launchers get the legacy `mipmap-*/ic_launcher.png` (rounded square) and `ic_launcher_round.png` (circle) at 48–192 px.
   - `icons/android/play-store-512.png` is the Google Play listing icon.
 - `icons/previews/icons.png` shows every variant under its real mask, for review.
+
+## Promo video
+
+`video/` builds a 45-second promo with [Remotion](https://www.remotion.dev). The renders are in `out/video/`:
+
+| File | Size | Use |
+|---|---|---|
+| `tragram-promo-9x16.mp4` | 1080 × 1920, 30 fps | Reels, TikTok, Shorts |
+| `tragram-promo-16x9.mp4` | 1920 × 1080, 30 fps | Website, YouTube |
+| `tragram-promo-ar-9x16.mp4` | 1080 × 1920, 30 fps | Arabic version, Reels, TikTok, Shorts |
+| `tragram-promo-ar-16x9.mp4` | 1920 × 1080, 30 fps | Arabic version, website, YouTube |
+
+Both are H.264 (BT.709) with 320 kb/s stereo AAC. The audio is mixed to −14 LUFS with peaks below −1 dBTP, the level Instagram, TikTok and YouTube normalise to. In 9:16, headlines and key UI stay clear of the top 11%, the bottom 20% and the right edge, where the apps draw their buttons and captions.
+
+| Time | Scene | On screen |
+|---|---|---|
+| 0–4.5 s | The problem | A phone lies face up at 3:12 a.m. while Telegram signals arrive. "Trading signals don't wait. / Neither should your execution." |
+| 4.5–10 s | Meet Tragram | The splash animation's ribbon logo and wordmark, then Telegram → Tragram → MT4 / MT5 |
+| 10–15 s | Connect your Telegram | The number is typed into the input card, Connect is tapped, Telegram links to Tragram, and channels are picked and switched on |
+| 15–20 s | Connect MT4 & MT5 | The server is confirmed and the account number typed, with a close-up on the MT5 / MT4 chips |
+| 20–27 s | Your channels. Your rules. Your risk. | Channel Settings: allowed symbols, trade limits, risk and position sizing with the lot size calculator, break-even, trailing stop |
+| 27–34.5 s | From signal to execution | Signal detected → parsed → rules validated → MT5 execution, ending on the "Order executed" notification |
+| 34.5–38.5 s | Automation without losing control | Connection status lifted out of Home; a channel paused with one switch |
+| 38.5–45 s | Brand | Logo, "Connect. Automate. Trade your way.", Telegram → MT4 / MT5, Download Tragram |
+
+The Arabic version has the same scenes, timing, music and sound design. It follows the `alt-ar` screenshot set:
+
+- **Screens:** the phone shows the app's own Arabic screens, built by `screens.js` from the app's strings, right to left. Trade rows, symbols, channel names and account tags stay in English, as in the app.
+- **Layout:** the whole film is mirrored. In 16:9 the text sits on the right and the phone on the left; Telegram → Tragram → MT4 / MT5 and the signal pipeline run right to left. In 9:16 the social apps' buttons move to the left in Arabic, so the mirrored safe area still holds.
+- **Type:** SF Arabic, with SF Pro for Latin and digits (the system font, as in `ar.css`). Headlines are Heavy, with no tracking or stroke, which would break the letter joins.
+- **Text:** the headlines reuse the set's Arabic copy where it exists ("اربط حساب تيليجرام", "اربط حسابك MT4 & MT5") and the app's terms in the cards (الرموز المسموحة، حدود التداول، حجم العقد، وقف الخسارة).
+- **Signals:** the Telegram signals stay in English, as posted.
+
+How it's built:
+
+- **The real UI:** `npm run snapshot` loads the screenshot pages from `src/` in Chrome. It lets `screens.js`, `settings.js` and `kit.js` build them, then saves the result into `video/src/ui/`:
+  - each screen's DOM;
+  - the alt set's and the onboarding art's pop-out cards;
+  - the icon sprite and the CSS;
+  - the position of every part the video animates.
+
+  The video draws that DOM, not pictures of it, so text stays sharp in close-ups and single fields, cards and switches can move on their own. Run it again after changing a screen.
+- **The logo** is the splash animation from `splash/splash.html`: the same geometry, gradients, reveal masks and timing.
+- **Timing:** `video/src/timeline.json` holds the scene and voice timings. The video and the audio mix both read it, so cuts, sounds and voice stay in sync.
+- **Voice-over:** `npm run voice` renders the script on this Mac with Kokoro-82M (Apache-2.0), voice `af_heart`. The model (about 330 MB) downloads on the first run.
+  - The brand name goes to the model as phonemes ("TRAG-ram"), because its dictionary reads it as "tradj-ram".
+  - The clips are in `video/audio/vo/`. To use a recorded voice, replace the WAVs and keep their names, adjust `vo` in `timeline.json` if the lengths change, then run `npm run audio`.
+- **Arabic voice-over:** `npm run voice:ar` renders the Arabic script (Modern Standard Arabic, line by line from the English one) on this Mac with Chatterbox Multilingual by Resemble AI (MIT licence). The model is about 3.3 GB and downloads on the first run.
+  - Each line is rendered in three takes. Whisper large-v3-turbo (about 1.1 GB, also local) transcribes every take back, and the take closest to the script that fits its scene is kept. `video/audio/vo-ar/vo.json` records what Whisper heard and the score; every take is kept in `video/audio/vo-ar/takes/` (not in git) to choose another by ear.
+  - Pauses inside a line are capped at 0.25 s; the model sometimes leaves half-second gaps at commas.
+  - The voice is conditioned on `video/audio/vo-ar/reference.wav`, an Arabic line (s2) the model spoke in its own sample voice. With an English reference, words were misread or repeated. That clip also competes as a take of s2, and won: in new takes the model kept confusing "Tragram" and "تيليجرام". s2 runs about a second into the Telegram scene.
+  - The closing ("Tragram. اربط. أتمِت. تداول بطريقتك.") is read as one sentence and cut at its pauses. On its own, "Tragram." made the model ramble.
+  - The model runs on the ONNX Runtime that transformers.js installs. Its language model graph is patched once (`scripts/lib/onnx-gqa.mjs`) to drop two empty attention inputs that only ONNX Runtime 1.24+ accepts; 1.24+ has no Intel Mac build.
+  - `npm run audio:ar` mixes it with the same music and effects into `video/public/audio/mix-ar.wav`, placed by `vo_ar` in `timeline.json`. To use a recorded Arabic voice, replace the WAVs in `video/audio/vo-ar/`, adjust `vo_ar`, and run `npm run audio:ar`.
+- **Music and sound effects:** `npm run audio` builds them in code, from oscillators and noise. No samples or licensed tracks are used.
+  - The music is a calm 120 BPM bed in B minor that resolves to D major on the logo. Every cut lands on a beat.
+  - The effects include phone buzzes, notification pings, key clicks, taps, switches, whooshes, data blips, chimes and impacts. Each one sits on the frame where its visual happens.
+  - The track ends on a three-note sonic logo (D–A–F♯). The music ducks under the voice.
+  - It writes `video/public/audio/mix.wav` plus stems (`music`, `sfx`, `voice`) in `video/audio/stems/`.
+- **Fonts:** `npm run snapshot` copies Aeonik from `fonts/` or `~/Library/Fonts` into `video/public/fonts/`. That folder is not in git, as with `fonts/`.
+
+```bash
+cd video
+npm install
+npm run snapshot          # UI, CSS, logo and fonts from ../src and ../splash
+npm run voice             # voice-over (the first run downloads the model)
+npm run audio             # music, sound effects and the mix
+npm run render            # both formats into ../out/video/
+npm run render -- 9x16    # one format; add --fps 60 for 60 fps
+npm run studio            # preview and scrub in Remotion Studio (Tragram-AR-* are the Arabic compositions)
+
+npm run voice:ar          # Arabic voice-over (the first run downloads the two models)
+npm run audio:ar          # Arabic mix
+npm run render:ar         # both Arabic formats into ../out/video/
+```
+
+The signal in the video uses the app's demo trade (XAUUSD, buy 0.12 lot at 4,412.50, from Aurum Gold Signals), so the post, the parsed trade, the Home screen and the "Order executed" notification all agree. The repo has no official App Store or Google Play badge artwork, so the end card names the stores in text. Apple and Google require their own badge files; drop those into `S8Brand.tsx` to use them.

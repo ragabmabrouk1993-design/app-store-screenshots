@@ -1,0 +1,45 @@
+{
+  "_": "Master timeline in seconds, shared by the video (src/) and the audio mix (scripts/audio.mjs). Music runs at 120 BPM with beat 1 on 4.5 s, so every scene cut falls on a beat.",
+  "duration": 45,
+  "bpm": 120,
+  "beatZero": 4.5,
+  "scenes": {
+    "problem": [0, 4.5],
+    "meet": [4.5, 10],
+    "telegram": [10, 15],
+    "mt": [15, 20],
+    "rules": [20, 27],
+    "signal": [27, 34.5],
+    "control": [34.5, 38.5],
+    "brand": [38.5, 45]
+  },
+  "vo": {
+    "s1": 0.9,
+    "s2": 4.95,
+    "s3": 10.35,
+    "s4": 15.3,
+    "s5": 20.3,
+    "s6": 27.3,
+    "s7a": 34.75,
+    "s7b": 36.55,
+    "s8a": 38.95,
+    "s8b": 39.9,
+    "s8c": 40.75,
+    "s8d": 41.75
+  },
+  "_vo_ar": "Start of each Arabic voice line (audio/vo-ar/), used by the Tragram-AR compositions and npm run audio -- ar.",
+  "vo_ar": {
+    "s1": 0.9,
+    "s2": 4.7,
+    "s3": 11.35,
+    "s4": 15.3,
+    "s5": 20.3,
+    "s6": 27.05,
+    "s7a": 34.75,
+    "s7b": 36.6,
+    "s8a": 38.95,
+    "s8b": 39.9,
+    "s8c": 40.75,
+    "s8d": 41.75
+  }
+}

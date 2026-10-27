@@ -1,0 +1,11 @@
+/* Video-only additions to the snapshotted UI (src/ui/ui.css). */
+
+/* Switches animate: the scenes set --k per frame (0 off → 1 on); without it, .on decides as in the app. */
+.tv-anim .switch { --k: 0; background: color-mix(in srgb, #1A69F1 calc(var(--k) * 100%), #484B53) !important; }
+.tv-anim .switch.on { --k: 1; }
+.tv-anim .switch::after { left: calc(2px + var(--k) * 22px) !important; }
+/* right to left (Arabic): the knob sits on the left when on, as in ../src/ar.css */
+.tv-anim[dir="rtl"] .switch::after, .tv-anim [dir="rtl"] .switch::after { left: calc(24px - var(--k) * 22px) !important; }
+
+/* lock screen status bar: no time (the big clock shows it) */
+.tv-sb .sb .time { display: none; }
