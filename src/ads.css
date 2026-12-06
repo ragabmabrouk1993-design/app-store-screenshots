@@ -72,3 +72,36 @@ html.ad, html.ad body { width: var(--w); height: var(--h); overflow: hidden; bac
 
 /* concept mark for internal review copies only (not on the final export) */
 .ad .concept { display: none; }
+
+/* ---- v2 layout: one idea per ad, nothing overlaps, disclaimer in its own band ---- */
+.ad .band { position: absolute; z-index: 20; left: 0; right: 0; bottom: 0; padding: 12px 26px 14px; text-align: center;
+  background: #03050B; border-top: 1px solid rgba(140,175,255,.14);
+  font: 400 11px/1.5 var(--ar, system-ui); color: rgba(220,226,238,.72); }
+.ad .note { position: absolute; z-index: 20; left: 32px; right: 32px; text-align: center;
+  font: 400 11.5px/1.5 var(--ar, system-ui); color: rgba(220,226,238,.66); }
+.ad .sig.v2 { width: 340px; padding: 12px 14px 10px; }
+.ad .sig.v2 .tx { font-size: 14.5px; white-space: nowrap; }
+.ad .lbl { position: absolute; z-index: 13; font: 600 12px/1 var(--ar, system-ui); color: #8FA3C4; text-align: center; }
+/* chips row */
+.ad .chips { position: absolute; z-index: 12; left: 24px; right: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; direction: rtl; }
+.ad .chip { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 12px; white-space: nowrap;
+  background: rgba(30,36,50,.92); border: .5px solid rgba(140,175,255,.28); font: 600 13px/1 var(--ar, system-ui); color: #fff; }
+.ad .chip .ck { width: 16px; height: 16px; border-radius: 5px; background: #1A69F1; display: flex; align-items: center; justify-content: center; }
+.ad .chip .ck svg { width: 11px; height: 11px; }
+/* before / after comparison */
+.ad .cmp { position: absolute; z-index: 12; display: flex; gap: 12px; direction: rtl; }
+.ad .cmp .col { flex: 1; padding: 14px 14px 12px; border-radius: 18px; background: rgba(20,25,36,.94); border: 1px solid rgba(255,255,255,.07); }
+.ad .cmp .col.new { background: linear-gradient(180deg, rgba(26,105,241,.20), rgba(26,105,241,.08)); border-color: rgba(90,150,255,.45);
+  box-shadow: 0 0 40px rgba(26,105,241,.22); }
+.ad .cmp h4 { margin: 0 0 10px; font: 700 14px/1 var(--ar, system-ui); color: #FF8A8A; }
+.ad .cmp .new h4 { color: #6FB2FF; }
+.ad .cmp .row { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid rgba(255,255,255,.06);
+  font: 400 13px/1.35 var(--ar, system-ui); color: #AEB6C6; }
+.ad .cmp .new .row { color: #fff; }
+.ad .cmp .row i { width: 20px; height: 20px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font: 600 11px/1 var(--sf); font-style: normal; background: rgba(255,255,255,.08); color: #AEB6C6; }
+.ad .cmp .new .row i { background: #1A69F1; }
+.ad .cmp .row i svg { width: 12px; height: 12px; }
+.ad.story .chip { font-size: 15px; padding: 10px 14px; }
+.ad.story .cmp .row { font-size: 13.5px; }
+.ad.story .cmp h4 { font-size: 16px; }

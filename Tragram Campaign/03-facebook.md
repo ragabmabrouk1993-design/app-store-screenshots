@@ -91,8 +91,10 @@ Tragram يربط قنوات تيليجرام اللي تختارها بحساب�
 
 **Static brief** (rendered as `creatives/A1-away_feed_1080x1350.png` and `A1-away_story-reels_1080x1920.png`)
 - **Composition:** the brand row at the top, then the two-line headline with the second line in the blue gradient, then the subline.
-- **Story:** a signal card from the channel (concept mock: "Aurum Gold Signals · XAUUSD BUY 4412.50 · SL 4405 · TP 4418/4430").
-- **Flow:** a blue arrow down to the app's "تم تنفيذ الأمر" notification, over the Arabic Home screen on the titanium phone.
+- **Hero, a single flow centred under the text:** the channel's signal card (concept mock: "Aurum Gold Signals · XAUUSD BUY 4412.50 · SL 4405 · TP 4418") → blue arrow → the app's "تم تنفيذ الأمر" notification.
+- **Feed:** three rule chips underneath (حجم العقد · الرموز المسموحة · الحدود اليومية).
+- **Story:** the risk line under the flow, and the phone rising from the bottom showing Settings → "عند ابتعاد السعر".
+- **Layout rules (all creatives):** nothing overlaps, and no screen with balances or P/L is shown. In Feed the disclaimer sits in its own bottom band; in Story it is a line inside the safe zone.
 - **Background:** the alt set's dark navy with blue glow, dots and signal rings.
 - **Safe zone (9:16):** text stays between 14% and 65% of the height.
 
@@ -141,9 +143,11 @@ Tragram يقرأ الإشارة من القناة اللي اخترتها، وي
 - **Footer:** the risk line.
 
 **Static brief** (`creatives/A2-manual_*`)
-- Two columns. On the right, a "manual" card with three struck-through steps and a red "يدويًا" tag.
-- On the left, "مع Tragram" (green tag): the signal card → arrow → the "تم تنفيذ الأمر" notification.
-- Behind them, the phone tilted 6° showing the Arabic Connected Channels screen.
+- A clean before/after comparison in two equal cards.
+- **"يدويًا" (right, grey):** 3 numbered steps (تنسخ الإشارة · تفتح MT5 وتُدخل الرمز والسعر · تكتب وقف الخسارة والأهداف).
+- **"مع Tragram" (left, blue glow):** 3 checked steps (تختار القناة مرة واحدة · تحدّد حجم العقد والرموز · الإشارة المؤهلة تُرسل لحسابك).
+- **Feed:** chips MT4 · MT5 · بدون VPS · بدون سكربتات.
+- **Story:** the phone at the bottom showing the "ربط تيليجرام" screen.
 
 **Video, 17 s, 9:16** (`A2-manual_vid_v1`)
 
@@ -190,8 +194,8 @@ Tragram يقرأ الإشارة من القناة اللي اخترتها، وي
 - **Footer:** the risk line.
 
 **Static brief** (`creatives/A3-risk_*`)
-- An upright phone showing the app's Arabic Channel Settings, scrolled to "المخاطر وحجم المركز".
-- Four checked setting chips float around it, alternating sides.
+- Four checked setting chips in a row under the text (حجم العقد · الرموز المسموحة · الحد اليومي للصفقات · التعادل ووقف الخسارة المتحرك).
+- Below them, an upright phone showing the app's Arabic Channel Settings at "المخاطر وحجم المركز". Nothing overlaps the phone.
 
 **Video, 20 s, 9:16** (`A3-risk_vid_v1`)
 
