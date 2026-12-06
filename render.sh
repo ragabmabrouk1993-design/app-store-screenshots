@@ -18,9 +18,10 @@
 #   the canvas is 476 x 952 pt, as Google Play takes at most 2:1.
 # Facebook page: src/fb-*.html -> out/facebook/ at 2x: cover-en.png, cover-ar.png (1640x924), post-en.png, post-ar.png
 #   (1080x1350, the first post), profile.png (1080x1080)
+# Campaign ads: src/ad-*.html (written by tools/ad_pages.py) -> "Tragram Campaign/creatives/" at 2x (A1-away_feed_1080x1350.png etc.)
 # Google Play feature graphic: src/feature-en.html, src/feature-ar.html -> out/feature/feature-en.png, feature-ar.png (1024x500)
 #   ./render.sh            render everything
-#   ./render.sh dark       render only the dark set (or: light, alt, alt-ar, alt-android, alt-ar-android, onb, onb-ar, onb-mock, onb-mock-ar, feature, facebook)
+#   ./render.sh dark       render only the dark set (or: light, alt, alt-ar, alt-android, alt-ar-android, onb, onb-ar, onb-mock, onb-mock-ar, feature, facebook, ads)
 #   ./render.sh dark 04    render only dark 04-*
 #   RAW=1 ./render.sh 01   render the bare in-app screen at 440x956pt (debug/compare)
 cd "$(dirname "$0")" || exit 1
@@ -32,9 +33,20 @@ shot() { "$CHROME" --headless=new --disable-gpu --hide-scrollbars --default-back
 # opaque background: Google Play wants 24-bit PNGs without alpha
 ashot() { "$CHROME" --headless=new --disable-gpu --hide-scrollbars --run-all-compositor-stages-before-draw --force-device-scale-factor=$ADSF \
   --window-size=476,952 --virtual-time-budget=5000 --allow-file-access-from-files --screenshot="$PWD/$1" "file://$PWD/$2?android" >/dev/null 2>&1; }
-sets="light dark alt alt-ar alt-android alt-ar-android onb onb-ar onb-mock onb-mock-ar feature facebook"
-case "$1" in light|dark|alt|alt-ar|alt-android|alt-ar-android|onb|onb-ar|onb-mock|onb-mock-ar|feature|facebook) sets=$1; shift;; esac
+sets="light dark alt alt-ar alt-android alt-ar-android onb onb-ar onb-mock onb-mock-ar feature facebook ads"
+case "$1" in light|dark|alt|alt-ar|alt-android|alt-ar-android|onb|onb-ar|onb-mock|onb-mock-ar|feature|facebook|ads) sets=$1; shift;; esac
 for set in $sets; do
+  if [ "$set" = ads ]; then
+    [ -n "$RAW" ] && continue
+    d="Tragram Campaign/creatives"; mkdir -p "$d"
+    while read -r n w h; do
+      case "$n" in ''|\#*) continue;; esac; [ -n "$1" ] && [[ "$n" != $1* ]] && continue
+      c=${n%%-*}; f=${n#*-}; case $c in away) c=A1-away;; manual) c=A2-manual;; risk) c=A3-risk;; esac
+      case $f in feed) o="${c}_feed_1080x1350";; story) o="${c}_story-reels_1080x1920";; tg) o="${c}_telegram-post_1280x720";; esac
+      shot 2 "$w,$h" "$d/$o.png" "src/ad-$n.html"; echo "$d/$o.png"
+    done < src/ad-sizes.txt
+    continue
+  fi
   if [ "$set" = facebook ]; then
     [ -n "$RAW" ] && continue
     mkdir -p out/facebook

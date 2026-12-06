@@ -1,0 +1,74 @@
+/* Campaign ads: src/ad-*.html, written by tools/ad_pages.py. ./render.sh ads renders them at 2x into
+   "Tragram Campaign/creatives/".
+     feed   540 x 675 -> 1080 x 1350 (Facebook Feed, 4:5)
+     story  540 x 960 -> 1080 x 1920 (Facebook Stories and Reels, 9:16). Text stays between y 134 and y 624
+            (top 14% and bottom 35% kept clear for the platform UI; verify against Meta's current safe zones).
+     tg     640 x 360 -> 1280 x 720  (Telegram channel post image, 16:9)
+   Arabic, right to left, on the alt set's background with its phone, app screens and notification. Load after ar.css. */
+
+html.ad, html.ad body { width: var(--w); height: var(--h); overflow: hidden; background: #03050B; }
+.canvas.ad { width: var(--w); height: var(--h); }
+.canvas.ad.dark.alt { background:
+    radial-gradient(60% 45% at 50% 8%, rgba(38,104,255,.36) 0%, rgba(38,104,255,0) 100%),
+    radial-gradient(45% 40% at 0% 90%, rgba(26,105,241,.24) 0%, rgba(26,105,241,0) 100%),
+    radial-gradient(40% 35% at 100% 100%, rgba(45,200,255,.14) 0%, rgba(45,200,255,0) 100%),
+    linear-gradient(180deg, #070B18 0%, #03050B 65%, #050913 100%); }
+.ad .bgdots { -webkit-mask-image: radial-gradient(70% 40% at 50% 15%, #000 0%, rgba(0,0,0,.3) 60%, transparent 100%); }
+.ad svg.rings { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+.ad .device { z-index: 5; }
+.ad .notif, .ad .sig, .ad .pill, .ad .steps { z-index: 12; }
+.ad .notif { transform-origin: 0 0; }
+
+/* copy */
+.ad .copy { position: absolute; z-index: 8; left: 30px; right: 30px; text-align: center; }
+.ad .brand { display: inline-flex; align-items: center; gap: 10px; direction: ltr; font: 700 19px/1 Aeonik; color: #fff; letter-spacing: -.02em; }
+.ad .brand .ai { width: 34px; height: 34px; border-radius: 9px; background: url(app-icon.png) center/cover;
+  box-shadow: 0 0 0 1px rgba(140,175,255,.25), 0 0 24px rgba(26,105,241,.3); }
+.ad .hl { margin-top: 16px; font: 700 36px/1.22 var(--ar, system-ui); color: #fff; }
+.ad .hl em { font-style: normal; background: linear-gradient(92deg, #7FB0FF 0%, #2F7BFF 55%, #1A69F1 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ad .sl { margin: 12px auto 0; max-width: 440px; font: 400 16px/1.6 var(--ar, system-ui); color: #C6CCD8; text-wrap: pretty; }
+.ad .risk { position: absolute; z-index: 20; left: 0; right: 0; padding: 26px 22px 10px; text-align: center;
+  background: linear-gradient(180deg, rgba(3,5,11,0) 0%, rgba(3,5,11,.9) 45%, rgba(3,5,11,.96) 100%);
+  font: 400 10.5px/1.45 var(--ar, system-ui); color: rgba(220,226,238,.7); }
+.ad .risk.inline { background: none; padding: 0 22px; }
+/* stories: bigger type for 9:16 */
+.ad.story .hl { font-size: 46px; }
+.ad.story .sl { font-size: 19px; max-width: 460px; }
+.ad.story .brand { font-size: 22px; } .ad.story .brand .ai { width: 40px; height: 40px; }
+.ad.story .risk { font-size: 12px; }
+
+/* Telegram-style signal message (concept mock of a channel post) */
+.ad .sig { position: absolute; width: 250px; padding: 10px 12px 9px; border-radius: 16px 16px 16px 4px; direction: ltr; text-align: left;
+  background: linear-gradient(180deg, #1F2A3C, #172133); border: 1px solid rgba(110,160,255,.18);
+  box-shadow: 0 20px 40px -12px rgba(0,0,0,.7); font-family: var(--sf); color: #E8EDF7; }
+.ad .sig .who { display: flex; align-items: center; gap: 7px; font: 600 12.5px/1 var(--sf); color: #6FB2FF; }
+.ad .sig .who i { width: 20px; height: 20px; border-radius: 50%; background: radial-gradient(circle at 32% 26%, #FFE7A1 0%, #E3AB31 42%, #8C5B10 100%); }
+.ad .sig .tx { margin-top: 7px; font: 500 13.5px/1.45 var(--sf); }
+.ad .sig .tx b { color: #26BF61; }
+.ad .sig .tm { margin-top: 3px; text-align: right; font: 400 10px/1 var(--sf); color: rgba(200,210,230,.5); }
+
+/* arrow between the signal and the result */
+.ad .flow { position: absolute; z-index: 11; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: #1A69F1; box-shadow: 0 0 24px rgba(26,105,241,.6); color: #fff; }
+.ad .flow svg { width: 18px; height: 18px; }
+
+/* setting chips (risk angle): the app's own setting names */
+.ad .pill { position: absolute; display: flex; align-items: center; gap: 9px; padding: 10px 14px; border-radius: 16px; white-space: nowrap;
+  background: linear-gradient(180deg, rgba(40,46,60,.97), rgba(28,33,45,.97)); border: .5px solid rgba(140,175,255,.26);
+  box-shadow: 0 18px 36px -10px rgba(0,0,0,.7), 0 0 30px rgba(26,105,241,.18); font: 600 14px/1.2 var(--ar, system-ui); color: #fff; }
+.ad .pill .ck { width: 20px; height: 20px; flex: none; border-radius: 6px; background: #1A69F1; display: flex; align-items: center; justify-content: center; }
+.ad .pill .ck svg { width: 13px; height: 13px; }
+.ad .pill small { display: block; font: 400 11.5px/1.3 var(--ar, system-ui); color: var(--secondary); }
+
+/* manual-steps card (copying angle) */
+.ad .steps { position: absolute; padding: 12px 14px; border-radius: 16px; background: rgba(20,24,33,.94); border: 1px solid rgba(255,255,255,.08);
+  box-shadow: 0 18px 36px -10px rgba(0,0,0,.7); font: 400 13px/1.9 var(--ar, system-ui); color: #AEB6C6; }
+.ad .steps b { display: block; margin-bottom: 2px; font-weight: 700; color: #fff; font-size: 13.5px; }
+.ad .steps s { text-decoration-color: rgba(224,0,0,.75); text-decoration-thickness: 1.5px; }
+.ad .tag { position: absolute; z-index: 13; padding: 5px 10px; border-radius: 9px; font: 700 11px/1 var(--ar, system-ui); }
+.ad .tag.old { background: rgba(224,0,0,.16); color: #FF7B7B; border: 1px solid rgba(224,0,0,.35); }
+.ad .tag.new { background: rgba(38,191,97,.14); color: #4BD585; border: 1px solid rgba(38,191,97,.35); }
+
+/* concept mark for internal review copies only (not on the final export) */
+.ad .concept { display: none; }
