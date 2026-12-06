@@ -1,0 +1,8 @@
+# name width height (CSS px, rendered at 2x), written by tools/ad_pages.py
+away-feed 540 675
+away-story 540 960
+away-tg 640 360
+manual-feed 540 675
+manual-story 540 960
+risk-feed 540 675
+risk-story 540 960
