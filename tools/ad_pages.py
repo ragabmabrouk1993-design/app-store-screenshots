@@ -70,39 +70,61 @@ MANUAL = ("كفاية نسخ يدوي<br>من <em>تيليجرام إلى MT4/MT
 RISKC = ("حدّد إدارة المخاطر أولًا<br><em>ثم شغّل التنفيذ التلقائي</em>",
          "حجم العقد، الرموز المسموحة، الحد اليومي للصفقات، والتعادل… لكل قناة إعداداتها.")
 
+# ---------------------------------------------------------------- v2 building blocks
+def band():                     # feed / tg: disclaimer in its own band at the bottom
+    return f'  <div class="band">{RISK}</div>\n'
+
+def note(top):                  # story: disclaimer as a line inside the safe zone
+    return f'  <div class="note" style="top:{top}px">{RISK}</div>\n'
+
+def sig2(cx, y, scale=1.0):
+    return (f'  <div class="sig v2" style="left:{cx - 170 * scale:.0f}px;top:{y}px;transform:scale({scale});transform-origin:0 0">'
+            '<div class="who"><i></i>Aurum Gold Signals</div>'
+            '<div class="tx">XAUUSD <b>BUY</b> 4412.50 · SL 4405 · TP 4418</div><div class="tm">09:41</div></div>\n')
+
+def notif2(cx, y, w=340):
+    sc = w / 404
+    return notif(round(cx - w / 2), y, round(sc, 4))
+
+def chips(top, items):
+    c = "".join(f'<span class="chip"><span class="ck">{CHECK}</span>{t}</span>' for t in items)
+    return f'  <div class="chips" style="top:{top}px">{c}</div>\n'
+
+def cmp(top, left=24, right=24):
+    old = ["تنسخ الإشارة من القناة", "تفتح MT5 وتُدخل الرمز والسعر", "تكتب وقف الخسارة والأهداف"]
+    new = ["تختار القناة مرة واحدة", "تحدّد حجم العقد والرموز", "الإشارة المؤهلة تُرسل لحسابك"]
+    o = "".join(f'<div class="row"><i>{k + 1}</i>{t}</div>' for k, t in enumerate(old))
+    n = "".join(f'<div class="row"><i>{CHECK}</i>{t}</div>' for t in new)
+    return (f'  <div class="cmp" style="top:{top}px;left:{left}px;right:{right}px">'
+            f'<div class="col"><h4>يدويًا</h4>{o}</div><div class="col new"><h4>مع Tragram</h4>{n}</div></div>\n')
+
+AWAY_SET = '<div class="app"><div data-k="sb"></div><div data-settings data-scroll-to="away" data-top="134"></div></div>'
+CONNECT_TG = '<div class="app" data-screen="connectTelegram"></div>'
+RISK_CHIPS = ["حجم العقد", "الرموز المسموحة", "الحد اليومي للصفقات", "التعادل ووقف الخسارة المتحرك"]
+RULE_CHIPS = ["حجم العقد", "الرموز المسموحة", "الحدود اليومية"]
+
 PAGES = {
-    # ---- away: signal arrives -> executed on the phone while you're away
-    "away-feed": ("feed", rings(540, 675, 270, 640) + copy(30, *AWAY) +
-                  phone(270, 655, -6, .62, HOME) + sig(28, 256) + flow(136, 372) + notif(110, 418, .78) + risk(bottom=0)),
-    "away-story": ("story", rings(540, 960, 270, 900) + copy(140, *AWAY) + risk(top=470) +
-                   phone(270, 860, -6, .74, HOME) + sig(40, 540, 1.05) + flow(150, 636) + notif(96, 682, .84)),
-    "away-tg": ("tg", rings(640, 360, 170, 380, n=6) + copy(40, *AWAY, hl_size=30, sl_w=330, brand=False).replace('left: 30px', '').replace(
-                    'class="copy" style="top:40px"', 'class="copy" style="top:46px;left:268px;right:28px;text-align:right"') +
-                phone(150, 370, -8, .5, HOME) + notif(40, 150, .6) + risk(top=286, extra='left:268px;text-align:right;padding:0 28px 0 0')),
-    # ---- manual: old manual steps vs Tragram
-    "manual-feed": ("feed", rings(540, 675, 270, 640) + copy(30, *MANUAL) +
-                    phone(372, 640, 6, .6, CHANNELS) +
-                    '  <div class="tag old" style="left:404px;top:262px">يدويًا</div>\n'
-                    '  <div class="steps" dir="rtl" style="left:270px;top:290px;width:240px"><b>قبل</b>'
-                    '<s>نسخ الإشارة من القناة</s><br><s>فتح MT5 وإدخال الرمز والسعر</s><br><s>كتابة وقف الخسارة والأهداف</s></div>\n'
-                    '  <div class="tag new" style="left:30px;top:262px">مع Tragram</div>\n' +
-                    sig(28, 290, .92) + flow(118, 390) + notif(28, 436, .62) + risk(bottom=0)),
-    "manual-story": ("story", rings(540, 960, 270, 900) + copy(140, *MANUAL) + risk(top=470) +
-                     phone(380, 880, 6, .7, CHANNELS) +
-                     '  <div class="tag old" style="left:398px;top:540px">يدويًا</div>\n'
-                     '  <div class="steps" dir="rtl" style="left:262px;top:568px;width:250px"><b>قبل</b>'
-                     '<s>نسخ الإشارة من القناة</s><br><s>فتح MT5 وإدخال الرمز والسعر</s><br><s>كتابة وقف الخسارة والأهداف</s></div>\n'
-                     '  <div class="tag new" style="left:28px;top:540px">مع Tragram</div>\n' +
-                     sig(26, 568, .92) + flow(116, 668) + notif(26, 714, .62)),
-    # ---- risk: the app's channel settings, with its own setting names as chips
-    "risk-feed": ("feed", rings(540, 675, 270, 640) + copy(30, *RISKC) +
-                  phone(270, 650, 0, .6, SETTINGS("risk")) +
-                  pill(300, 300, "حجم عقد ثابت", "أو نسبة من رأس المال") + pill(24, 360, "الحد الأقصى للصفقات يوميًا") +
-                  pill(318, 432, "تفعيل التعادل") + pill(30, 500, "وقف الخسارة المتحرك") + risk(bottom=0)),
-    "risk-story": ("story", rings(540, 960, 270, 900) + copy(140, *RISKC) + risk(top=470) +
-                   phone(270, 870, 0, .72, SETTINGS("risk")) +
-                   pill(296, 540, "حجم عقد ثابت", "أو نسبة من رأس المال") + pill(22, 602, "الحد الأقصى للصفقات يوميًا") +
-                   pill(312, 682, "تفعيل التعادل") + pill(26, 746, "وقف الخسارة المتحرك")),
+    # A1 away: one flow, signal -> executed, plus the rules it follows. No phone, no balances.
+    "away-feed": ("feed", rings(540, 675, 270, 470, n=7) + copy(26, *AWAY) +
+                  sig2(270, 290) + flow(252, 380) + notif2(270, 428) + chips(538, RULE_CHIPS) + band()),
+    "away-story": ("story", rings(540, 960, 270, 1000) + copy(138, *AWAY) +
+                   sig2(270, 418) + flow(252, 500) + notif2(270, 544) + note(640) +
+                   phone(270, 990, 0, .78, AWAY_SET)),
+    "away-tg": ("tg", rings(640, 360, 170, 180, n=6) +
+                copy(0, *AWAY, hl_size=28, sl_w=300, brand=False).replace(
+                    'class="copy" style="top:0px"', 'class="copy" style="top:36px;left:330px;right:26px;text-align:right"') +
+                sig2(170, 62, .86) + flow(152, 150) + notif2(170, 196, 292) +
+                band()),
+    # A2 manual: a clean before / after comparison.
+    "manual-feed": ("feed", rings(540, 675, 270, 620, n=7) + copy(26, *MANUAL) + cmp(322) +
+                    chips(512, ["MT4", "MT5", "بدون VPS", "بدون سكربتات"]) + band()),
+    "manual-story": ("story", rings(540, 960, 270, 1000) + copy(138, *MANUAL, hl_size=38) + cmp(392) + note(588) +
+                     phone(270, 990, 0, .78, CONNECT_TG)),
+    # A3 risk: the settings chips, then the app's settings screen.
+    "risk-feed": ("feed", rings(540, 675, 270, 640) + copy(26, *RISKC) + chips(262, RISK_CHIPS) +
+                  phone(270, 590, 0, .62, SETTINGS("risk")) + band()),
+    "risk-story": ("story", rings(540, 960, 270, 1000) + copy(138, *RISKC) + chips(420, RISK_CHIPS) + note(530) +
+                   phone(270, 920, 0, .8, SETTINGS("risk"))),
 }
 
 HEAD = """<!doctype html>
