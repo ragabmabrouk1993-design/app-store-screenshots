@@ -76,3 +76,12 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
   background: linear-gradient(160deg, #3D84FF 0%, #1A69F1 60%, #1450C8 100%); box-shadow: 0 10px 24px -8px rgba(26,105,241,.8); }
 .tg .hl.big { font-size: 38px; }
 .tg .stack .notif { position: absolute; }
+
+/* v2 typography: consistent rhythm — brand / 2-line headline / 2-line subline / store badges */
+.tg .copy4 { top: 40px; }
+.tg .hl.big { margin-top: 26px; font-size: 35px !important; line-height: 1.42; font-weight: 700; }
+.tg .hl.big em { display: inline-block; margin-top: 2px; }
+.tg .copy4 .sl { margin-top: 16px; font-size: 13.5px; line-height: 1.85; color: #AEBBD3; max-width: 292px; }
+.tg .copy4 .stores { margin-top: 22px; }
+.tg .disc { bottom: 16px; font-size: 9px; color: rgba(174,187,211,.55); }
+.tg .copy4 .chips { margin-top: 22px; }
