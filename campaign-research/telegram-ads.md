@@ -184,3 +184,18 @@
 - اتضافت على الـ 14 بوستر، في سطر اللوجو.
 - مدة التجربة (7 أيام) مأكدها صاحب التطبيق في 2026-12-07، ومش منشورة في صفحات المتاجر وقت المراجعة.
 - قبل التشغيل: اتأكد إن التجربة ظاهرة في شاشة الاشتراك داخل التطبيق، وإن شروطها مكتوبة في منشور قناة @tragramapp (شرط 5.7: شروط المنتج المدفوع لازم تكون واضحة).
+
+### English versions (2026-12-07)
+
+Posters: `out/telegram-ads/tg-ad-en-*.png|jpg` (14), built from the Arabic ones by `src/tg-ad-en.py`.
+Telegram rule 4.7: English ads must target **English-language channels**, and the destination channel must be in English too.
+
+| Poster | Ad text (≤160) | Chars |
+|---|---|---|
+| 5 Never miss | Never miss a signal from your favorite Telegram channels again. Tragram executes them on your MT4/MT5 account automatically, by your settings. Try 7 days free. | 159 |
+| 6 Auto | Execute your favorite Telegram channels' trades automatically, hands-free. Set lot size and symbols once, and Tragram handles the rest on MT4/MT5. | 146 |
+| 7 Sleep | Signals arrive while you sleep or work, and Tragram executes them on your MT4/MT5 account the moment they land, within your rules. Try 7 days free. | 147 |
+| 9 One app | All your favorite Telegram signal channels in one app. Tragram executes each channel's trades on MT4/MT5 automatically, with its own settings. | 142 |
+| 10 Manual | Stop copying every trade into MT4/MT5 by hand. Tragram executes your favorite Telegram channels' signals automatically, by your settings. | 137 |
+| 11 Gold | Gold signals from your favorite Telegram channels, executed automatically on MT4/MT5 at the lot size you set. Try Tragram free for 7 days. | 138 |
+| 13/14 Fast | Markets move fast. Tragram executes your favorite channels' trades automatically the moment a signal arrives, within the risk settings you choose. | 146 |

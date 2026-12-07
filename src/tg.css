@@ -98,3 +98,19 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 .tg .row:has(.chipset) { flex-wrap: wrap; row-gap: 6px; padding: 8px 0; }
 .tg .row:has(.chipset) .k { flex: 1 0 100%; }
 .tg .row .v.chipset { margin-right: 0; gap: 5px; }
+
+/* English posters (src/tg-ad-en-*.html, built by tg-ad-en.py): left-to-right copy in the same right-hand column */
+.tg.en, .tg.en * { font-family: Aeonik, "SF Pro Display", Inter, system-ui, sans-serif; }
+.tg.en .copy4 { text-align: left; direction: ltr; }
+.tg.en .brand { justify-content: flex-start; }
+.tg.en .trial { left: auto; right: 0; }
+.tg.en .hl.big { font-size: 33px !important; line-height: 1.18; letter-spacing: -.02em; }
+.tg.en .copy4 .sl { line-height: 1.6; font-size: 13.5px; }
+.tg.en .stores { justify-content: flex-start; }
+.tg.en .disc { text-align: left; right: auto; left: 316px; width: 300px; }
+.tg.en .card, .tg.en .notif .nt { direction: ltr; text-align: left; }
+.tg.en .card .ct small { margin-right: 0; margin-left: auto; }
+.tg.en .row .v { margin-right: 0; margin-left: auto; }
+.tg.en .sig b { text-align: left; }
+.tg.en .hl.big { font-size: 31px !important; line-height: 1.16; margin-top: 24px; }
+.tg.en .copy4 .sl { margin-top: 14px; }
