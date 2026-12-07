@@ -98,3 +98,7 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 .tg .row:has(.chipset) { flex-wrap: wrap; row-gap: 6px; padding: 8px 0; }
 .tg .row:has(.chipset) .k { flex: 1 0 100%; }
 .tg .row .v.chipset { margin-right: 0; gap: 5px; }
+
+/* official store badges (src/badge-app-store.svg, src/badge-google-play.svg), 135:40 */
+.tg .stores { gap: 8px; }
+.tg .stores img.badge { height: 36px; width: auto; display: block; border-radius: 6px; box-shadow: 0 8px 20px -8px rgba(0,0,0,.7); }
