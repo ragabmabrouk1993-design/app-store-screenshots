@@ -4,3 +4,5 @@ __pycache__/
 # Run fonts/install.sh to fetch the Apple fonts; put the Aeonik files in fonts/ by hand.
 fonts/*
 !fonts/install.sh
+!fonts/ibm-plex-sans-arabic-*.woff2
+!fonts/IBM-Plex-Sans-Arabic-OFL.txt

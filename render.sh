@@ -18,6 +18,7 @@
 #   the canvas is 476 x 952 pt, as Google Play takes at most 2:1.
 # Facebook page: src/fb-*.html -> out/facebook/ at 2x: cover-en.png, cover-ar.png (1640x924), post-en.png, post-ar.png
 #   (1080x1350, the first post), profile.png (1080x1080)
+# Telegram Ads: src/tg-ad-*.html -> out/telegram-ads/ at 2x (1280x720, 16:9); Arabic letters fall back to fonts/ibm-plex-sans-arabic-*.woff2
 # Google Play feature graphic: src/feature-en.html, src/feature-ar.html -> out/feature/feature-en.png, feature-ar.png (1024x500)
 #   ./render.sh            render everything
 #   ./render.sh dark       render only the dark set (or: light, alt, alt-ar, alt-android, alt-ar-android, onb, onb-ar, onb-mock, onb-mock-ar, feature, facebook)
@@ -32,9 +33,16 @@ shot() { "$CHROME" --headless=new --disable-gpu --hide-scrollbars --default-back
 # opaque background: Google Play wants 24-bit PNGs without alpha
 ashot() { "$CHROME" --headless=new --disable-gpu --hide-scrollbars --run-all-compositor-stages-before-draw --force-device-scale-factor=$ADSF \
   --window-size=476,952 --virtual-time-budget=5000 --allow-file-access-from-files --screenshot="$PWD/$1" "file://$PWD/$2?android" >/dev/null 2>&1; }
-sets="light dark alt alt-ar alt-android alt-ar-android onb onb-ar onb-mock onb-mock-ar feature facebook"
-case "$1" in light|dark|alt|alt-ar|alt-android|alt-ar-android|onb|onb-ar|onb-mock|onb-mock-ar|feature|facebook) sets=$1; shift;; esac
+sets="light dark alt alt-ar alt-android alt-ar-android onb onb-ar onb-mock onb-mock-ar feature facebook telegram"
+case "$1" in light|dark|alt|alt-ar|alt-android|alt-ar-android|onb|onb-ar|onb-mock|onb-mock-ar|feature|facebook|telegram) sets=$1; shift;; esac
 for set in $sets; do
+  if [ "$set" = telegram ]; then
+    [ -n "$RAW" ] && continue
+    mkdir -p out/telegram-ads
+    for f in src/tg-ad-*.html; do n=$(basename "$f" .html); [ -n "$1" ] && [[ "$n" != tg-ad-$1* ]] && continue
+      shot 2 640,360 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
+    continue
+  fi
   if [ "$set" = facebook ]; then
     [ -n "$RAW" ] && continue
     mkdir -p out/facebook

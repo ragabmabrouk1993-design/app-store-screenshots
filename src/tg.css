@@ -1,0 +1,65 @@
+/* Telegram Ads creatives: src/tg-ad-*.html -> out/telegram-ads/*.png at 2x (1280 x 720, 16:9).
+   The alt set's navy background, phone and cards, mirrored for Arabic. Load after fb.css.
+   Arabic letters: SF Arabic where installed (macOS), else IBM Plex Sans Arabic from fonts/ (OFL). */
+
+@font-face { font-family: TgArabic; font-weight: 400; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+  src: local("SF Arabic"), local("SFArabic-Regular"), url(../fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 500; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+  src: local("SF Arabic Medium"), local("SFArabic-Medium"), url(../fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 600; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+  src: local("SF Arabic Semibold"), local("SFArabic-Semibold"), url(../fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 700; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+  src: local("SF Arabic Bold"), local("SFArabic-Bold"), url(../fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2"); }
+html[lang="ar"] .tg, html[lang="ar"] .tg * { font-family: TgArabic, system-ui, sans-serif !important; }
+
+html.fb.tg, html.fb.tg body { width: 640px; height: 360px; }
+.canvas.fb.tg { width: 640px; height: 360px; }
+.canvas.fb.tg.dark.alt { background:
+    radial-gradient(42% 70% at 22% 30%, rgba(38,104,255,.34) 0%, rgba(38,104,255,0) 100%),
+    radial-gradient(40% 60% at 100% 100%, rgba(26,105,241,.20) 0%, rgba(26,105,241,0) 100%),
+    linear-gradient(180deg, #070B18 0%, #03050B 70%, #050913 100%); }
+.tg .bgdots { -webkit-mask-image: radial-gradient(50% 80% at 25% 35%, #000 0%, rgba(0,0,0,.3) 60%, transparent 100%); }
+
+/* copy: right half (RTL) */
+.tg .copy4 { right: 34px; top: 34px; width: 292px; text-align: right; }
+.tg .brand { font-size: 17px; gap: 9px; }
+.tg .brand .ai { width: 32px; height: 32px; border-radius: 8px; }
+html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
+.tg .hl { margin-top: 18px; font-size: 37px; font-weight: 700; line-height: 1.22; letter-spacing: 0; }
+.tg .sl { margin-top: 12px; font-size: 13.5px; line-height: 1.65; color: #B7C3DA; }
+.tg .chips { margin-top: 16px; justify-content: flex-start; flex-wrap: wrap; }
+.tg .chips span { height: 26px; font-size: 11.5px; padding: 0 11px; font-weight: 600; }
+.tg .chips span.lt { direction: ltr; }
+.tg .disc { position: absolute; z-index: 9; right: 34px; bottom: 14px; width: 330px; text-align: right;
+  font-size: 9.5px; line-height: 1.4; color: rgba(183,195,218,.62); }
+
+/* phone + cards: left half */
+.tg .device { transform-origin: 0 0; }
+.tg .pop { z-index: 12; }
+.tg .card { position: absolute; z-index: 12; padding: 12px 13px; border-radius: 16px;
+  background: linear-gradient(180deg, rgba(22,32,58,.96) 0%, rgba(12,18,36,.97) 100%);
+  border: 1px solid rgba(120,160,255,.22);
+  box-shadow: 0 24px 44px -14px rgba(0,0,0,.8), 0 0 40px rgba(26,105,241,.20); }
+.tg .card .ct { white-space: nowrap; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #fff; }
+.tg .card .ct small { margin-right: auto; font-size: 10.5px; font-weight: 500; color: #8DB6FF; }
+.tg .row { display: flex; align-items: center; gap: 9px; min-height: 38px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.tg .row:last-child { border-bottom: 0; }
+.tg .row .k { font-size: 11.5px; color: #B7C3DA; white-space: nowrap; }
+.tg .row .v { margin-right: auto; font-size: 12.5px; font-weight: 700; color: #fff; direction: ltr; }
+.tg .row .v.chipset { display: flex; gap: 4px; }
+.tg .row .v.chipset span { height: 20px; padding: 0 7px; border-radius: 10px; background: rgba(26,105,241,.18);
+  border: 1px solid rgba(90,151,255,.35); font-size: 10px; font-weight: 700; color: #A9C8FF; display: inline-flex; align-items: center; }
+.tg .st { height: 20px; padding: 0 8px; border-radius: 10px; display: inline-flex; align-items: center; font-size: 10.5px; font-weight: 700; }
+.tg .st.ok { background: rgba(46,204,113,.16); color: #5BE39A; border: 1px solid rgba(46,204,113,.35); }
+.tg .st.skip { background: rgba(255,184,0,.13); color: #FFC94D; border: 1px solid rgba(255,184,0,.32); }
+.tg .st.off { background: rgba(255,255,255,.07); color: #B7C3DA; border: 1px solid rgba(255,255,255,.14); }
+.tg .sig b { display: block; font-size: 12.5px; color: #fff; direction: ltr; text-align: right; }
+.tg .sig small { display: block; margin-top: 2px; font-size: 10.5px; color: #8E9BB5; }
+.tg .switch { flex: none; }
+
+/* keep the price line off the copy */
+.tg [data-deco="wave"] { -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 42%, transparent 56%); }
+.tg .sig b, .tg .sig small, .tg .st { white-space: nowrap; }
+.tg .switch.mini { width: 34px; height: 19px; border-radius: 10px; margin-right: auto; }
+.tg .switch.mini::after { top: 2px; left: 2px; width: 19px; height: 15px; border-radius: 8px; }
+.tg .switch.mini.on::after { left: 13px; }
