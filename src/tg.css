@@ -63,3 +63,16 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 .tg .switch.mini { width: 34px; height: 19px; border-radius: 10px; margin-right: auto; }
 .tg .switch.mini::after { top: 2px; left: 2px; width: 19px; height: 15px; border-radius: 8px; }
 .tg .switch.mini.on::after { left: 13px; }
+
+/* v2: app-download set — bigger promise headline, store badges, stacked notifications */
+.tg .stores { display: flex; gap: 8px; margin-top: 16px; justify-content: flex-start; }
+.tg .store { height: 34px; padding: 0 12px 0 10px; border-radius: 9px; display: inline-flex; align-items: center; gap: 7px; direction: ltr;
+  background: #fff; color: #0A0F1C; box-shadow: 0 8px 20px -8px rgba(0,0,0,.6); }
+.tg .store svg { width: 16px; height: 16px; }
+.tg .store span { display: flex; flex-direction: column; line-height: 1; text-align: left; }
+.tg .store small { font-size: 7.5px; font-weight: 500; letter-spacing: .02em; }
+.tg .store b { font-size: 12.5px; font-weight: 700; margin-top: 1px; }
+.tg .cta { display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; font-size: 13px; font-weight: 700; color: #fff;
+  background: linear-gradient(160deg, #3D84FF 0%, #1A69F1 60%, #1450C8 100%); box-shadow: 0 10px 24px -8px rgba(26,105,241,.8); }
+.tg .hl.big { font-size: 38px; }
+.tg .stack .notif { position: absolute; }
