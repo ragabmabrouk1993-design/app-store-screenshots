@@ -93,3 +93,8 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
   background: linear-gradient(160deg, #3D84FF 0%, #1A69F1 60%, #1450C8 100%);
   box-shadow: 0 8px 22px -8px rgba(26,105,241,.9), inset 0 1px 0 rgba(255,255,255,.25); }
 .tg .trial b { font-weight: 700; direction: ltr; }
+
+/* rows with symbol chips: label on its own line, chips on the line below — no overlap on narrow cards */
+.tg .row:has(.chipset) { flex-wrap: wrap; row-gap: 6px; padding: 8px 0; }
+.tg .row:has(.chipset) .k { flex: 1 0 100%; }
+.tg .row .v.chipset { margin-right: 0; gap: 5px; }
