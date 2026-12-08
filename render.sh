@@ -18,7 +18,7 @@
 #   the canvas is 476 x 952 pt, as Google Play takes at most 2:1.
 # Facebook page: src/fb-*.html -> out/facebook/ at 2x: cover-en.png, cover-ar.png (1640x924), post-en.png, post-ar.png
 #   (1080x1350, the first post), profile.png (1080x1080)
-# Telegram Ads: src/tg-ad-*.html -> out/telegram-ads/ at 2x (1280x720, 16:9); Arabic letters fall back to fonts/ibm-plex-sans-arabic-*.woff2
+# Telegram Ads: src/tg-ad-*.html -> out/telegram-ads/ at 2x (1280x720, 16:9); src/tg-trial-*.html -> 1080x1080 channel posts; Arabic letters fall back to fonts/ibm-plex-sans-arabic-*.woff2
 # Google Play feature graphic: src/feature-en.html, src/feature-ar.html -> out/feature/feature-en.png, feature-ar.png (1024x500)
 #   ./render.sh            render everything
 #   ./render.sh dark       render only the dark set (or: light, alt, alt-ar, alt-android, alt-ar-android, onb, onb-ar, onb-mock, onb-mock-ar, feature, facebook)
@@ -41,6 +41,8 @@ for set in $sets; do
     mkdir -p out/telegram-ads
     for f in src/tg-ad-*.html; do n=$(basename "$f" .html); [ -n "$1" ] && [[ "$n" != tg-ad-$1* ]] && continue
       shot 2 640,360 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
+    # square channel posts (7-day trial), 1080x1080
+    for f in src/tg-trial-*.html; do n=$(basename "$f" .html); shot 1.6875 640,640 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
     continue
   fi
   if [ "$set" = facebook ]; then
