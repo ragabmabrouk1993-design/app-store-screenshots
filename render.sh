@@ -39,7 +39,7 @@ for set in $sets; do
   if [ "$set" = telegram ]; then
     [ -n "$RAW" ] && continue
     mkdir -p out/telegram-ads
-    for f in src/tg-ad-*.html; do n=$(basename "$f" .html); [ -n "$1" ] && [[ "$n" != tg-ad-$1* ]] && continue
+    for f in src/tg-ad-*.html src/tg-post-*.html; do n=$(basename "$f" .html); [ -n "$1" ] && [[ "$n" != tg-ad-$1* ]] && continue
       shot 2 640,360 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
     # square channel posts (7-day trial), 1080x1080
     for f in src/tg-trial-*.html; do n=$(basename "$f" .html); shot 1.6875 640,640 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
