@@ -41,3 +41,51 @@ Source: t.me/s previews (last ~20 posts). All 20 accepted by the Telegram Ads po
 
 Also accepted by the portal but not measurable (public preview disabled): https://t.me/forexsignalstrialgroup (26,368 subscribers on its profile page).
 
+
+## Rounds 3-4: 40 more channels, from the Ads portal's own 'Similar channels' tool (measured 2026-12-08)
+
+| # | Channel | Subscribers | Median views | Signals w/ entry+SL+TP |
+|---|---|---|---|---|
+| 30 | https://t.me/kojoforextrades | 290.0K | 22000 | 3/20 |
+| 31 | https://t.me/Novascalperchannel | 24.4K | 2590 | 3/15 |
+| 32 | https://t.me/BrianTradingForex | 47.8K | 2255 | 8/18 |
+| 33 | https://t.me/EasyForexPips | 234.0K | 2190 | 1/19 |
+| 34 | https://t.me/Forex_Signals_4x | 12.8K | 2125 | 20/20 |
+| 35 | https://t.me/mmsignalsfx | 101.0K | 1410 | 1/19 |
+| 36 | https://t.me/anabelsignals | 34.2K | 1390 | 6/20 |
+| 37 | https://t.me/US30Marketview | 14.3K | 966 | 15/20 |
+| 38 | https://t.me/top_tradingsignals | 32.0K | 884 | 4/20 |
+| 39 | https://t.me/Forexxauusdgolsignal | 13.2K | 812 | 0/17 |
+| 40 | https://t.me/Forex_Signals_Pirates | 8.7K | 767 | 20/20 |
+| 41 | https://t.me/elitetrading_signals | 17.1K | 730 | 9/20 |
+| 42 | https://t.me/AutoTraderz | 17.4K | 542 | 1/8 |
+| 43 | https://t.me/forexsignalsxauusd | 10.5K | 484 | 18/20 |
+| 44 | https://t.me/GoldScalperNinja | 11.4K | 464 | 4/20 |
+| 45 | https://t.me/degramchannel | 8.3K | 445 | 1/14 |
+| 46 | https://t.me/with_bugti_trade | 2.0K | 427 | 14/20 |
+| 47 | https://t.me/HellenaSignals | 5.8K | 351 | 1/17 |
+| 48 | https://t.me/DailyFxSignals27 | 13.4K | 334 | 5/20 |
+| 49 | https://t.me/Official_ForexSignals | 7.4K | 310 | 9/20 |
+| 50 | https://t.me/PriceAction_ICT | 10.3K | 274 | 0/20 |
+| 51 | https://t.me/XAUUSD_BTCSIGNA | 2.0K | 125 | 11/19 |
+| 52 | https://t.me/mycforexsignals | 3.1K | 78 | 16/20 |
+| 53 | https://t.me/marketgodcommunity | 9.8K | 1680 | 0/17 |
+| 54 | https://t.me/wetradewaves | 5.0K | 772 | 0/19 |
+| 55 | https://t.me/RioTradersResultsVIP | 2.1K | 566 | 0/20 |
+| 56 | https://t.me/TFXC_RESULTS | 9.4K | 695 | 0/7 |
+| 57 | https://t.me/hktradeideas | 1.0K | 197 | 2/19 |
+| 58 | https://t.me/goldkillervi | 2.7K | 195 | 0/20 |
+| 59 | https://t.me/YZETradingFREE | 1.5K | 76 | 8/20 |
+| 60 | https://t.me/brentsnipers | 18.9K | 741 | 3/20 |
+| 61 | https://t.me/Wavetraders | 3.2K | 401 | 0/20 |
+| 62 | https://t.me/WavesScoutForex | 5.1K | 330 | 15/20 |
+| 63 | https://t.me/smcFinesse | 3.2K | 288 | 6/20 |
+| 64 | https://t.me/smcforexsignals02 | 6.8K | 154 | 6/19 |
+| 65 | https://t.me/Gold_Signals_Academy | 2.3K | 148 | 12/20 |
+| 66 | https://t.me/FoxyInnerCircleTrader | 3.2K | 120 | 0/20 |
+| 67 | https://t.me/FXBillionaireclub | 1.6K | 88 | 20/20 |
+| 68 | https://t.me/goldTrading_Cool42330 | 2.6K | 64 | 16/20 |
+| 69 | https://t.me/gbpmasterr | 4.2K | 99 | 0/7 |
+
+The 3 English campaigns (Never miss / Auto / Sleep English, 4 TON each, On Hold) target these 70 channels (20 + 9 + 40 + forexsignalstrialgroup); the portal counts 68.
+
