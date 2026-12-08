@@ -36,33 +36,33 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 /* phone + cards: left half */
 .tg .device { transform-origin: 0 0; }
 .tg .pop { z-index: 12; }
-.tg > .card { position: absolute; z-index: 12; padding: 12px 13px; border-radius: 16px;
+:is(.tg > .card, .tg > .stage > .card) { position: absolute; z-index: 12; padding: 12px 13px; border-radius: 16px;
   background: linear-gradient(180deg, rgba(22,32,58,.96) 0%, rgba(12,18,36,.97) 100%);
   border: 1px solid rgba(120,160,255,.22);
   box-shadow: 0 24px 44px -14px rgba(0,0,0,.8), 0 0 40px rgba(26,105,241,.20); }
-.tg > .card .ct { white-space: nowrap; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #fff; }
-.tg > .card .ct small { margin-right: auto; font-size: 10.5px; font-weight: 500; color: #8DB6FF; }
-.tg > .card .row { display: flex; align-items: center; gap: 9px; min-height: 38px; border-bottom: 1px solid rgba(255,255,255,.07); }
-.tg > .card .row:last-child { border-bottom: 0; }
-.tg > .card .row .k { font-size: 11.5px; color: #B7C3DA; white-space: nowrap; }
-.tg > .card .row .v { margin-right: auto; font-size: 12.5px; font-weight: 700; color: #fff; direction: ltr; }
-.tg > .card .row .v.chipset { display: flex; gap: 4px; }
-.tg > .card .row .v.chipset span { height: 20px; padding: 0 7px; border-radius: 10px; background: rgba(26,105,241,.18);
+:is(.tg > .card, .tg > .stage > .card) .ct { white-space: nowrap; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #fff; }
+:is(.tg > .card, .tg > .stage > .card) .ct small { margin-right: auto; font-size: 10.5px; font-weight: 500; color: #8DB6FF; }
+:is(.tg > .card, .tg > .stage > .card) .row { display: flex; align-items: center; gap: 9px; min-height: 38px; border-bottom: 1px solid rgba(255,255,255,.07); }
+:is(.tg > .card, .tg > .stage > .card) .row:last-child { border-bottom: 0; }
+:is(.tg > .card, .tg > .stage > .card) .row .k { font-size: 11.5px; color: #B7C3DA; white-space: nowrap; }
+:is(.tg > .card, .tg > .stage > .card) .row .v { margin-right: auto; font-size: 12.5px; font-weight: 700; color: #fff; direction: ltr; }
+:is(.tg > .card, .tg > .stage > .card) .row .v.chipset { display: flex; gap: 4px; }
+:is(.tg > .card, .tg > .stage > .card) .row .v.chipset span { height: 20px; padding: 0 7px; border-radius: 10px; background: rgba(26,105,241,.18);
   border: 1px solid rgba(90,151,255,.35); font-size: 10px; font-weight: 700; color: #A9C8FF; display: inline-flex; align-items: center; }
-.tg > .card .st { height: 20px; padding: 0 8px; border-radius: 10px; display: inline-flex; align-items: center; font-size: 10.5px; font-weight: 700; }
-.tg > .card .st.ok { background: rgba(46,204,113,.16); color: #5BE39A; border: 1px solid rgba(46,204,113,.35); }
-.tg > .card .st.skip { background: rgba(255,184,0,.13); color: #FFC94D; border: 1px solid rgba(255,184,0,.32); }
-.tg > .card .st.off { background: rgba(255,255,255,.07); color: #B7C3DA; border: 1px solid rgba(255,255,255,.14); }
-.tg > .card .sig b { display: block; font-size: 12.5px; color: #fff; direction: ltr; text-align: right; }
-.tg > .card .sig small { display: block; margin-top: 2px; font-size: 10.5px; color: #8E9BB5; }
-.tg > .card .switch { flex: none; }
+:is(.tg > .card, .tg > .stage > .card) .st { height: 20px; padding: 0 8px; border-radius: 10px; display: inline-flex; align-items: center; font-size: 10.5px; font-weight: 700; }
+:is(.tg > .card, .tg > .stage > .card) .st.ok { background: rgba(46,204,113,.16); color: #5BE39A; border: 1px solid rgba(46,204,113,.35); }
+:is(.tg > .card, .tg > .stage > .card) .st.skip { background: rgba(255,184,0,.13); color: #FFC94D; border: 1px solid rgba(255,184,0,.32); }
+:is(.tg > .card, .tg > .stage > .card) .st.off { background: rgba(255,255,255,.07); color: #B7C3DA; border: 1px solid rgba(255,255,255,.14); }
+:is(.tg > .card, .tg > .stage > .card) .sig b { display: block; font-size: 12.5px; color: #fff; direction: ltr; text-align: right; }
+:is(.tg > .card, .tg > .stage > .card) .sig small { display: block; margin-top: 2px; font-size: 10.5px; color: #8E9BB5; }
+:is(.tg > .card, .tg > .stage > .card) .switch { flex: none; }
 
 /* keep the price line off the copy */
 .tg [data-deco="wave"] { -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 42%, transparent 56%); }
-.tg > .card .sig b, .tg > .card .sig small, .tg > .card .st { white-space: nowrap; }
-.tg > .card .switch.mini { width: 34px; height: 19px; border-radius: 10px; margin-right: auto; }
-.tg > .card .switch.mini::after { top: 2px; left: 2px; width: 19px; height: 15px; border-radius: 8px; }
-.tg > .card .switch.mini.on::after { left: 13px; }
+:is(.tg > .card, .tg > .stage > .card) .sig b, :is(.tg > .card, .tg > .stage > .card) .sig small, :is(.tg > .card, .tg > .stage > .card) .st { white-space: nowrap; }
+:is(.tg > .card, .tg > .stage > .card) .switch.mini { width: 34px; height: 19px; border-radius: 10px; margin-right: auto; }
+:is(.tg > .card, .tg > .stage > .card) .switch.mini::after { top: 2px; left: 2px; width: 19px; height: 15px; border-radius: 8px; }
+:is(.tg > .card, .tg > .stage > .card) .switch.mini.on::after { left: 13px; }
 
 /* v2: app-download set — bigger promise headline, store badges, stacked notifications */
 .tg .stores { display: flex; gap: 8px; margin-top: 16px; justify-content: flex-start; }
@@ -95,9 +95,9 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 .tg .trial b { font-weight: 700; direction: ltr; }
 
 /* rows with symbol chips: label on its own line, chips on the line below — no overlap on narrow cards */
-.tg > .card .row:has(.chipset) { flex-wrap: wrap; row-gap: 6px; padding: 8px 0; }
-.tg > .card .row:has(.chipset) .k { flex: 1 0 100%; }
-.tg > .card .row .v.chipset { margin-right: 0; gap: 5px; }
+:is(.tg > .card, .tg > .stage > .card) .row:has(.chipset) { flex-wrap: wrap; row-gap: 6px; padding: 8px 0; }
+:is(.tg > .card, .tg > .stage > .card) .row:has(.chipset) .k { flex: 1 0 100%; }
+:is(.tg > .card, .tg > .stage > .card) .row .v.chipset { margin-right: 0; gap: 5px; }
 
 /* English posters (src/tg-ad-en-*.html, built by tg-ad-en.py): left-to-right copy in the same right-hand column */
 .tg.en, .tg.en * { font-family: Aeonik, "SF Pro Display", Inter, system-ui, sans-serif; }
@@ -108,9 +108,9 @@ html[lang="ar"] .tg .brand { direction: ltr; justify-content: flex-end; }
 .tg.en .copy4 .sl { line-height: 1.6; font-size: 13.5px; }
 .tg.en .stores { justify-content: flex-start; }
 .tg.en .disc { text-align: left; right: auto; left: 316px; width: 300px; }
-.tg.en > .card, .tg.en .notif .nt { direction: ltr; text-align: left; }
-.tg.en > .card .ct small { margin-right: 0; margin-left: auto; }
-.tg.en > .card .row .v { margin-right: 0; margin-left: auto; }
-.tg.en > .card .sig b { text-align: left; }
+:is(.tg.en > .card, .tg.en > .stage > .card), .tg.en .notif .nt { direction: ltr; text-align: left; }
+:is(.tg.en > .card, .tg.en > .stage > .card) .ct small { margin-right: 0; margin-left: auto; }
+:is(.tg.en > .card, .tg.en > .stage > .card) .row .v { margin-right: 0; margin-left: auto; }
+:is(.tg.en > .card, .tg.en > .stage > .card) .sig b { text-align: left; }
 .tg.en .hl.big { font-size: 31px !important; line-height: 1.16; margin-top: 24px; }
 .tg.en .copy4 .sl { margin-top: 14px; }

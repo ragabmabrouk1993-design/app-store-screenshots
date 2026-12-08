@@ -41,6 +41,9 @@ for set in $sets; do
     mkdir -p out/telegram-ads
     for f in src/tg-ad-*.html src/tg-post-*.html; do n=$(basename "$f" .html); [ -n "$1" ] && [[ "$n" != tg-ad-$1* ]] && continue
       shot 2 640,360 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
+    # Facebook / Instagram feed ads (4:5), built from the Telegram posters by src/fb-ad-gen.py
+    mkdir -p out/facebook-ads
+    for f in src/fb-ad-*.html; do n=$(basename "$f" .html); shot 2 540,675 "out/facebook-ads/$n.png" "$f"; echo "out/facebook-ads/$n.png"; done
     # square channel posts (7-day trial), 1080x1080
     for f in src/tg-trial-*.html; do n=$(basename "$f" .html); shot 1.6875 640,640 "out/telegram-ads/$n.png" "$f"; echo "out/telegram-ads/$n.png"; done
     continue

@@ -1,0 +1,21 @@
+/* Facebook / Instagram feed ads, 4:5: src/fb-ad-*.html (built by fb-ad-gen.py) -> out/facebook-ads/ at 2x (1080 x 1350).
+   Loads after tg.css. Copy on top; the poster's phone, cards and notifications as one enlarged stage; store buttons at the bottom. */
+html.fb.tg.fb4, html.fb.tg.fb4 body, .canvas.fb.tg.fb4 { width: 540px; height: 675px; }
+.canvas.fb.tg.fb4.dark.alt { background:
+  radial-gradient(55% 40% at 50% 68%, rgba(38,104,255,.42) 0%, rgba(38,104,255,0) 100%),
+  radial-gradient(45% 30% at 100% 0%, rgba(45,200,255,.14) 0%, rgba(45,200,255,0) 100%),
+  linear-gradient(180deg, #081022 0%, #03050B 70%, #050913 100%); }
+.fb4 .bgdots { -webkit-mask-image: radial-gradient(70% 60% at 50% 30%, #000 0%, rgba(0,0,0,.3) 60%, transparent 100%); }
+.fb4 [data-deco="wave"] { display: none; }
+.fb4 .copy4 { left: 34px; right: 34px; top: 34px; width: auto; }
+.fb4 .hl.big { margin-top: 28px; font-size: 44px !important; line-height: 1.36; }
+.fb4 .copy4 .sl { margin-top: 10px; font-size: 15.5px; line-height: 1.75; max-width: 450px; color: #C3CEE2; }
+/* the landscape poster's phone group (left ~18..330, top ~70), scaled 1.42 and centred */
+.fb4 .stage { position: absolute; left: 0; top: 0; width: 640px; height: 640px; z-index: 5;
+  transform-origin: 0 0; transform: translate(34px, 176px) scale(1.32); }
+.fb4 .fade4 { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; z-index: 20;
+  background: linear-gradient(180deg, rgba(4,7,15,0) 0%, rgba(4,7,15,.88) 45%, #04070F 100%); }
+.fb4 .stores { position: absolute; left: 0; right: 0; top: 590px; margin: 0; justify-content: center; gap: 10px; z-index: 30; }
+.fb4 .store { height: 40px; padding: 0 14px 0 12px; border-radius: 10px; }
+.fb4 .store svg { width: 18px; height: 18px; } .fb4 .store b { font-size: 14px; } .fb4 .store small { font-size: 8.5px; }
+.fb4 .disc { left: 34px; right: 34px; width: auto; bottom: 12px; text-align: center; font-size: 10px; z-index: 30; }
