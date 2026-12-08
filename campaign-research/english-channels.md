@@ -24,3 +24,20 @@ Source: t.me/s previews (last ~20 posts). All 20 accepted by the Telegram Ads po
 | 18 | https://t.me/profxsignalsfree | 1.7K | 39 | 0/13 | 0 | 0.72 | yes | YES |
 | 19 | https://t.me/hearngoldtradigh962 | 1.6K | 31 | 0/20 | 0 | 3.62 | yes | no |
 | 20 | https://t.me/FreeMT4Indicators | 1.9K | 234 | 0/20 | 0 | 3.32 | yes | YES |
+
+## Round 2: 9 more active English channels (measured 2026-12-08, accepted by the Ads portal)
+
+| # | Channel | Subscribers | Median views | Signals w/ entry+SL+TP | Notes |
+|---|---|---|---|---|---|
+| 21 | https://t.me/firepipsignals | 234.0K | 21550 | 0/20 | academy/education style, no structured signals |
+| 22 | https://t.me/ssfgold | 38.4K | 730 | 5/17 | profit claims |
+| 23 | https://t.me/prosignalsfxx | 19.6K | 672 | 7/20 | claims a win rate for its VIP tier |
+| 24 | https://t.me/Srosh_signals | 10.9K | 1002 | 0/20 | profit claims |
+| 25 | https://t.me/ssfindices | 9.3K | 354 | 9/20 | indices, profit claims |
+| 26 | https://t.me/TheAcetrading | 2.5K | 367 | 0/19 | profit claims |
+| 27 | https://t.me/FxProfitSignalsFree | 2.1K | 314 | 0/13 | 1-2 free signals a week, VIP upsell |
+| 28 | https://t.me/FREEUS30XAUUSDSIGNALS | 4.1K | 324 | 0/16 | last post 5 days ago, profit claims |
+| 29 | https://t.me/dailychannels | 20.2K | 401 | 0/20 | directory of channels, not a signals channel |
+
+Also accepted by the portal but not measurable (public preview disabled): https://t.me/forexsignalstrialgroup (26,368 subscribers on its profile page).
+
