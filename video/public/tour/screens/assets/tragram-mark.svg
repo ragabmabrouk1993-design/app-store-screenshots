@@ -1,0 +1,16 @@
+<svg width="844" height="641" viewBox="0 0 844 641" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gFold" x1="429" y1="194" x2="429" y2="301" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0342C5"/><stop offset="1" stop-color="#002E9E"/>
+    </linearGradient>
+    <linearGradient id="gStem" x1="436" y1="194" x2="436" y2="640.926" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0054E9"/><stop offset="0.48" stop-color="#009DF8"/><stop offset="1" stop-color="#00E7EB"/>
+    </linearGradient>
+    <linearGradient id="gTop" x1="0" y1="97" x2="844" y2="97" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00B8EE"/><stop offset="0.48" stop-color="#008DF8"/><stop offset="1" stop-color="#0755F3"/>
+    </linearGradient>
+  </defs>
+  <path d="M366 194H492V301L366 194Z" fill="url(#gFold)"/>
+  <path d="M292 194H366L530 330C564 358 580 384 580 422V617C580 640 563 648 544 634L367 503C320 468 292 428 292 370V194Z" fill="url(#gStem)"/>
+  <path d="M0 194C14 84 105 0 218 0H844C830 110 739 194 626 194H0Z" fill="url(#gTop)"/>
+</svg>

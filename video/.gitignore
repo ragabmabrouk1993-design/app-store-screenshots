@@ -8,3 +8,6 @@ audio/stems-ar/
 audio/vo-ar/takes/
 public/audio/
 out/
+
+# the tour's design exports hold the designer's own details; only the built screens in public/tour are committed
+scripts/tour/design/
