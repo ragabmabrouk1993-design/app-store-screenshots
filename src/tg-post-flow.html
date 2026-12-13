@@ -1,0 +1,70 @@
+<!doctype html>
+<html class="fb tg" lang="en"><head><meta charset="utf-8"><title>Tragram · automatic execution post</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="light.css"><link rel="stylesheet" href="screens.css"><link rel="stylesheet" href="dark.css"><link rel="stylesheet" href="alt.css"><link rel="stylesheet" href="fb.css"><link rel="stylesheet" href="tg.css">
+<style>
+  /* Channel post, 1280 x 720 (render 640 x 360 at 2x). Flow: signal -> rules -> executed order. Bilingual. */
+  .tf, .tf * { font-family: TgArabic, Aeonik, "SF Pro Display", Inter, system-ui, sans-serif !important; }
+  .canvas.fb.tg.tf.dark.alt { background:
+    radial-gradient(55% 70% at 50% 45%, rgba(38,104,255,.26) 0%, rgba(38,104,255,0) 100%),
+    radial-gradient(40% 50% at 0% 100%, rgba(26,105,241,.14) 0%, rgba(26,105,241,0) 100%),
+    linear-gradient(180deg, #070B18 0%, #03050B 70%, #050913 100%); }
+  .tf .bgdots { -webkit-mask-image: radial-gradient(70% 80% at 50% 30%, #000 0%, rgba(0,0,0,.3) 60%, transparent 100%); }
+  .tf .hd { position: absolute; z-index: 9; left: 30px; right: 30px; top: 20px; display: flex; align-items: center; justify-content: space-between; }
+  .tf .hd img { width: 28px; height: auto; filter: drop-shadow(0 6px 16px rgba(26,105,241,.5)); }
+  .tf .pill { height: 24px; padding: 0 11px 0 9px; border-radius: 12px; display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(26,105,241,.16); border: 1px solid rgba(90,151,255,.4); font-size: 10px; font-weight: 700; letter-spacing: .08em; color: #CFE0FF; }
+  .tf .pill i { width: 6px; height: 6px; border-radius: 3px; background: #33D17A; box-shadow: 0 0 8px rgba(51,209,122,.9); }
+  .tf .tt { position: absolute; z-index: 9; left: 30px; right: 30px; top: 46px; text-align: center; }
+  .tf .tt h1 { margin: 0; font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; color: #fff; }
+  .tf em { font-style: normal; background: linear-gradient(92deg, #7FB0FF 0%, #2F7BFF 60%, #1A69F1 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tf .tt h2 { margin: 3px 0 0; font-size: 16px; line-height: 1.3; font-weight: 600; color: #AEBBD3; direction: rtl; }
+  .tf .row { position: absolute; z-index: 9; left: 30px; right: 30px; top: 112px; display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; align-items: stretch; }
+  .tf .arr { display: flex; align-items: center; justify-content: center; color: #5E9BFF; font-size: 20px; font-weight: 700; }
+  .tf .c { border-radius: 16px; padding: 11px 12px 12px; background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.025)); border: 1px solid rgba(140,175,255,.22);
+    box-shadow: 0 18px 40px -22px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.08); }
+  .tf .c.mid { background: linear-gradient(180deg, rgba(38,104,255,.28), rgba(38,104,255,.10)); border-color: rgba(110,165,255,.55); }
+  .tf .st { display: flex; align-items: center; gap: 7px; }
+  .tf .n { width: 20px; height: 20px; border-radius: 10px; font-size: 11px; font-weight: 700; color: #fff; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(160deg, #3D84FF, #1450C8); }
+  .tf .lb { font-size: 11.5px; font-weight: 700; color: #fff; line-height: 1.2; }
+  .tf .lb small { display: block; font-size: 10.5px; font-weight: 600; color: #9FB0CE; direction: rtl; text-align: right; margin-top: 1px; }
+  .tf .body { margin-top: 10px; }
+  .tf .bub { border-radius: 12px 12px 12px 4px; padding: 8px 10px; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.1); }
+  .tf .bub b { display: block; font-size: 13px; color: #fff; letter-spacing: .01em; }
+  .tf .bub span { display: block; margin-top: 3px; font-size: 10.5px; color: #9FB0CE; }
+  .tf .chip { display: block; margin-top: 6px; padding: 6px 9px; border-radius: 10px; background: rgba(255,255,255,.1); border: 1px solid rgba(160,195,255,.3); font-size: 10.5px; font-weight: 600; color: #E4EEFF; }
+  .tf .chip:first-child { margin-top: 0; }
+  .tf .chip s { text-decoration: none; display: block; direction: rtl; text-align: right; font-size: 10px; color: #A9BDE0; margin-top: 1px; }
+  .tf .ok { border-radius: 12px; padding: 8px 10px; background: rgba(51,209,122,.12); border: 1px solid rgba(51,209,122,.4); }
+  .tf .ok b { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #fff; }
+  .tf .ok b i { width: 16px; height: 16px; border-radius: 8px; background: #33D17A; color: #052; font-style: normal; font-size: 11px; display: flex; align-items: center; justify-content: center; }
+  .tf .ok span { display: block; margin-top: 4px; font-size: 10.5px; color: #B9C8E4; }
+  .tf .ok span.ar { direction: rtl; text-align: right; }
+  .tf .note { position: absolute; z-index: 9; left: 30px; right: 30px; top: 282px; text-align: center; font-size: 10.5px; color: #8190AC; }
+  .tf .ft { position: absolute; z-index: 9; left: 30px; right: 30px; bottom: 16px; display: flex; align-items: center; justify-content: space-between; }
+  .tf .cta { height: 32px; padding: 0 15px; border-radius: 16px; display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: #fff;
+    background: linear-gradient(160deg, #3D84FF 0%, #1A69F1 60%, #1450C8 100%); box-shadow: 0 10px 24px -8px rgba(26,105,241,.9), inset 0 1px 0 rgba(255,255,255,.25); }
+  .tf .cta span { opacity: .55; }
+  .tf .url { font-size: 11.5px; font-weight: 600; color: #8E9BB5; }
+</style>
+</head>
+<body>
+<div class="canvas light dark alt fb tg tf">
+  <div class="bgdots"></div>
+  <div class="hd"><img src="../brand/tragram-symbol.svg" alt=""><span class="pill"><i></i>TRY 7 DAYS FREE</span></div>
+  <div class="tt"><h1><em>Automatic</em> execution</h1><h2>تنفيذ تلقائي بدون أي تدخل منك</h2></div>
+  <div class="row">
+    <div class="c"><div class="st"><span class="n">1</span><span class="lb">Signal in your channel<small>إشارة في قناتك</small></span></div>
+      <div class="body"><div class="bub"><b>BUY XAUUSD</b><span>Entry · SL · TP</span></div></div></div>
+    <div class="arr">&#8594;</div>
+    <div class="c mid"><div class="st"><span class="n">2</span><span class="lb">Tragram applies your rules<small>تراجرام يطبّق قواعدك</small></span></div>
+      <div class="body"><span class="chip">Allowed symbols<s>الرموز المسموحة</s></span><span class="chip">Risk settings<s>إعدادات المخاطرة</s></span></div></div>
+    <div class="arr">&#8594;</div>
+    <div class="c"><div class="st"><span class="n">3</span><span class="lb">Order on MT4 / MT5<small>الصفقة على حسابك</small></span></div>
+      <div class="body"><div class="ok"><b><i>&#10003;</i>Order executed</b><span>XAUUSD · Buy</span><span class="ar">تم تنفيذ الصفقة</span></div></div></div>
+  </div>
+  <div class="note">Illustrative example · مثال توضيحي</div>
+  <div class="ft"><span class="cta">Try 7 days free <span>·</span> جرّب 7 أيام مجانًا</span><span class="url">tragram.app</span></div>
+</div>
+<script src="screens.js"></script><script src="settings.js"></script><script src="deco.js"></script><script src="kit.js"></script>
+</body></html>
