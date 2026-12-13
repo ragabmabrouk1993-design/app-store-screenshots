@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Tragram · missed trade post (light)</title>
+<style>
+@font-face { font-family: TgArabic; font-weight: 400; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;  src: local("SF Arabic"), local("SFArabic-Regular"), url(../fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 500; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;  src: local("SF Arabic Medium"), local("SFArabic-Medium"), url(../fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 600; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;  src: local("SF Arabic Semibold"), local("SFArabic-Semibold"), url(../fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2"); }
+@font-face { font-family: TgArabic; font-weight: 700; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;  src: local("SF Arabic Bold"), local("SFArabic-Bold"), url(../fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2"); }
+
+  /* Channel post, 1080 x 1080 (render 640 x 640 at 1.6875). Light design, bilingual question + answer. */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; }
+  .tm, .tm * { font-family: TgArabic, Aeonik, "SF Pro Display", Inter, system-ui, sans-serif; }
+  .tm { position: relative; width: 640px; height: 640px; overflow: hidden; color: #0B1630;
+    background: radial-gradient(60% 45% at 100% 0%, rgba(26,105,241,.16) 0%, rgba(26,105,241,0) 100%),
+                radial-gradient(50% 40% at 0% 100%, rgba(26,105,241,.10) 0%, rgba(26,105,241,0) 100%), #F6F9FF; }
+  .tm .top { position: absolute; left: 38px; right: 38px; top: 34px; display: flex; align-items: center; justify-content: space-between; }
+  .tm .top img { width: 36px; height: auto; }
+  .tm .pill { height: 28px; padding: 0 13px; border-radius: 14px; display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 700; letter-spacing: .08em;
+    color: #1A69F1; background: #E6EEFF; border: 1px solid #BFD3FF; }
+  .tm .pill i { width: 7px; height: 7px; border-radius: 4px; background: #22B76A; }
+  .tm .q { position: absolute; left: 38px; right: 38px; top: 84px; text-align: center; }
+  .tm .q h1 { margin: 0; font-size: 44px; line-height: 1.08; font-weight: 700; letter-spacing: -.025em; }
+  .tm .q h2 { margin: 8px 0 0; font-size: 36px; line-height: 1.25; font-weight: 700; color: #1A69F1; direction: rtl; }
+  .tm .pains { position: absolute; left: 38px; right: 38px; top: 220px; display: grid; gap: 10px; }
+  .tm .pain { display: flex; align-items: center; justify-content: space-between; gap: 14px; background: #fff; border: 1px solid #DCE6F7; border-radius: 16px; padding: 12px 18px;
+    box-shadow: 0 14px 30px -22px rgba(20,60,140,.45); }
+  .tm .pain .x { flex: none; width: 26px; height: 26px; border-radius: 13px; background: #FFE9EA; color: #E5484D; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+  .tm .pain .en { flex: 1; font-size: 16px; font-weight: 600; }
+  .tm .pain .ar { flex: 1; text-align: right; direction: rtl; font-size: 16px; font-weight: 600; color: #3C4A66; }
+  .tm .ans { position: absolute; left: 38px; right: 38px; top: 420px; border-radius: 20px; padding: 16px 20px; color: #fff;
+    background: linear-gradient(160deg, #3D84FF 0%, #1A69F1 60%, #1450C8 100%); box-shadow: 0 22px 40px -22px rgba(26,105,241,.9); }
+  .tm .ans b { display: block; font-size: 19px; line-height: 1.25; font-weight: 700; }
+  .tm .ans span { display: block; margin-top: 6px; font-size: 17px; line-height: 1.35; font-weight: 600; direction: rtl; text-align: right; opacity: .95; }
+  .tm .foot { position: absolute; left: 38px; right: 38px; bottom: 30px; display: flex; align-items: center; justify-content: space-between; }
+  .tm .cta { height: 40px; padding: 0 20px; border-radius: 20px; display: inline-flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 700; color: #1A69F1; background: #fff; border: 1.5px solid #1A69F1; }
+  .tm .cta span { opacity: .5; }
+  .tm .links { text-align: right; font-size: 12.5px; font-weight: 600; color: #5B6A88; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="tm">
+  <div class="top"><img src="../brand/tragram-symbol.svg" alt=""><span class="pill"><i></i>TRY 7 DAYS FREE</span></div>
+  <div class="q"><h1>Missed the trade again?</h1><h2>فاتتك الصفقة تاني؟</h2></div>
+  <div class="pains">
+    <div class="pain"><span class="x">&#10005;</span><span class="en">Away from the screen</span><span class="ar">بعيد عن الشاشة</span></div>
+    <div class="pain"><span class="x">&#10005;</span><span class="en">Late manual entry</span><span class="ar">دخول يدوي متأخر</span></div>
+    <div class="pain"><span class="x">&#10005;</span><span class="en">Copying every signal by hand</span><span class="ar">نسخ كل إشارة يدويًا</span></div>
+  </div>
+  <div class="ans"><b>Tragram executes supported signals from your Telegram channels on MT4 / MT5, using your rules.</b>
+    <span>ينفّذ Tragram إشارات قنواتك المدعومة على MT4 / MT5 وفق قواعدك.</span></div>
+  <div class="foot"><span class="cta">Try 7 days free <span>·</span> جرّب 7 أيام مجانًا</span><div class="links">tragram.app<br>t.me/tragramapp</div></div>
+</div>
+</body></html>
