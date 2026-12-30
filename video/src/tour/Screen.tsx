@@ -26,6 +26,9 @@ export const Screen: React.FC<{ name: string; scroll?: number; style?: React.CSS
     <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: '#04080F', ...style }}>
       <iframe ref={ref} src={staticFile(`tour/screens/${name}.html`)} title={name} scrolling="no"
         style={{ position: 'absolute', left: 0, top: -scroll, width: 440, height: h, border: 0, display: 'block', background: '#04080F' }} />
+      {/* while the page scrolls, the phone's status bar stays put, as on a real phone: the same screen, unscrolled,
+          shows through a strip at the top */}
+      {scroll > 0.5 && <Screen name={name} style={{ height: 56, boxShadow: '0 10px 18px rgba(4,8,15,.85)', zIndex: 2 }} />}
     </div>
   );
 };

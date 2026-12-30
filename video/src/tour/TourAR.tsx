@@ -2,7 +2,7 @@
    (translated and mirrored right to left by public/tour/screens/*.html); the left side carries the chapter and
    the narration as animated Arabic captions, so the preview reads without sound. Timing: data.ts. */
 import React from 'react';
-import { AbsoluteFill, continueRender, delayRender, staticFile } from 'remotion';
+import { AbsoluteFill, Html5Audio, continueRender, delayRender, getInputProps, staticFile } from 'remotion';
 import { Backdrop } from '../components/Backdrop';
 import { AppIcon, MTTile, TelegramIcon } from '../components/Icons';
 import { LogoSymbol, Wordmark } from '../components/Logo';
@@ -31,6 +31,7 @@ if (typeof document !== 'undefined') {
 
 const { lines: LINES, chapters: CHAPTERS, duration: DURATION } = TOUR;
 export const TOUR_DURATION = DURATION;
+const AUDIO = (getInputProps() as { audio?: string }).audio ?? 'tour-mix.wav';
 const LATIN = /[A-Za-z0-9]/;
 const toAr = (n: number) => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
 
@@ -57,7 +58,7 @@ const PUSH = 0.55;
 // ---------------------------------------------------------------- the phone and its screens
 const PhoneScreens: React.FC<{ t: number }> = ({ t }) => {
   let i = SHOTS.findIndex(s => t >= s.a && t < s.b);
-  if (i < 0) i = t < SHOTS[0].a ? 0 : SHOTS.length - 1;
+  if (i < 0) { i = 0; SHOTS.forEach((s, k) => { if (s.a <= t) i = k; }); }   // between lines: the screen last shown
   const cur = SHOTS[i];
   const groupStart = SHOTS.find(s => s.g === cur.g)!.a;
   const prev = SHOTS.filter(s => s.g === cur.g - 1).pop();
@@ -93,22 +94,52 @@ const PhoneLayer: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // ---------------------------------------------------------------- captions
+// A caption is revealed word by word. Some words travel together, so the right-to-left line never splits them:
+// a button name in «» (shown in the accent colour, without the marks) and a run of Latin words (App Store, Google
+// Play), which keeps its own left-to-right order. Trailing Arabic punctuation stays outside the group.
+type Tok = { text: string; tail: string; kind: 'ar' | 'latin' | 'label'; at: number; head?: string };
+const ARABIC = /[\u0600-\u06FF]/, TAIL = /([،.:؛!؟]+)$/;
+const tokens = (text: string): Tok[] => {
+  const ws = text.split(/\s+/).filter(Boolean), out: Tok[] = [];
+  for (let i = 0; i < ws.length; i++) {
+    const w = ws[i];
+    const q = w.indexOf('«');
+    if (q >= 0 && q <= 1) {            // «label», or و«label» (and …)
+      let j = i; while (j < ws.length - 1 && !ws[j].includes('»')) j++;
+      const all = ws.slice(i, j + 1).join(' '), m = all.match(/^(.?)«(.*)»(.*)$/);
+      out.push({ head: m ? m[1] : '', text: m ? m[2] : all.replace(/[«»]/g, ''), tail: m ? m[3] : '', kind: 'label', at: i }); i = j; continue;
+    }
+    const isLatin = (x: string) => LATIN.test(x) && !ARABIC.test(x.replace(TAIL, ''));
+    if (isLatin(w)) {
+      let j = i; while (j < ws.length - 1 && isLatin(ws[j + 1]) && !TAIL.test(ws[j])) j++;
+      const all = ws.slice(i, j + 1).join(' '), m = all.match(TAIL);
+      out.push({ text: m ? all.slice(0, -m[1].length) : all, tail: m ? m[1] : '', kind: 'latin', at: i }); i = j; continue;
+    }
+    out.push({ text: w, tail: '', kind: 'ar', at: i });
+  }
+  return out;
+};
+
 const Caption: React.FC<{ t: number; line: Line; center?: boolean }> = ({ t, line, center }) => {
-  const words = line.text.split(/\s+/);
+  const toks = tokens(line.text), count = line.text.split(/\s+/).filter(Boolean).length;
   const dur = line.b - line.a;
   const speak = Math.max(1.2, dur * 0.82);
   const out = 1 - E.inOut(prog(t, line.b - 0.05, line.b + 0.35));
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', direction: 'rtl', justifyContent: center ? 'center' : undefined, columnGap: 15, rowGap: 6, opacity: out, transform: `translateY(${-16 * (1 - out)}px)` }}>
-      {words.map((w, i) => {
-        const at = line.a + (speak * i) / words.length;
+      {toks.map((w, i) => {
+        const at = line.a + (speak * w.at) / count;
         const k = E.out(prog(t, at - 0.05, at + 0.4));
-        const latin = LATIN.test(w) && !/[؀-ۿ]/.test(w);
         return (
           <span key={i} style={{
             display: 'inline-block', opacity: k, transform: `translateY(${18 * (1 - k)}px)`, filter: k < 0.99 ? `blur(${5 * (1 - k)}px)` : undefined,
-            color: latin || w.startsWith('«') ? C.primaryHi : C.ink, unicodeBidi: 'isolate',
-          }}>{w}</span>
+            unicodeBidi: 'isolate', direction: 'rtl', whiteSpace: 'nowrap',
+          }}>
+            {w.head && <span style={{ color: C.ink }}>{w.head}</span>}
+            <span style={{ color: w.kind === 'ar' ? C.ink : C.primaryHi, fontWeight: w.kind === 'label' ? 700 : undefined,
+              direction: w.kind === 'latin' ? 'ltr' : 'rtl', unicodeBidi: 'isolate', display: 'inline-block' }}>{w.text}</span>
+            {w.tail && <span style={{ color: C.ink }}>{w.tail}</span>}
+          </span>
         );
       })}
     </div>
@@ -127,14 +158,14 @@ const TextPanel: React.FC<{ t: number }> = ({ t }) => {
     <div style={{ position: 'absolute', left: PANEL.left, top: 0, width: PANEL.right - PANEL.left, height: 1080, direction: 'rtl', fontFamily: AR_FONT, opacity: panelOut }}>
       {big > 0 && (
         <div style={{ position: 'absolute', right: 0, top: 360, width: '100%', opacity: big, transform: `translateY(${30 * (1 - big)}px)` }}>
-          <div style={{ fontSize: 150, fontWeight: 700, lineHeight: 1, color: 'transparent', background: `linear-gradient(180deg, ${C.primaryHi}, ${C.primary})`, WebkitBackgroundClip: 'text', backgroundClip: 'text' }}>{toAr(ch.i).padStart(2, '٠')}</div>
+          <div style={{ fontSize: 150, fontWeight: 700, lineHeight: 1, color: 'transparent', background: `linear-gradient(180deg, ${C.primaryHi}, ${C.primary})`, WebkitBackgroundClip: 'text', backgroundClip: 'text' }}>{toAr(ch.i)}</div>
           <div style={{ marginTop: 18, fontSize: 74, fontWeight: 700, color: C.ink, lineHeight: 1.2 }}>{ch.title}</div>
         </div>
       )}
       {!inGap && line && ch.i < 12 && (
         <div style={{ position: 'absolute', right: 0, top: 300, width: '100%' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, opacity: label, transform: `translateY(${14 * (1 - label)}px)`, marginBottom: 34 }}>
-            <div style={{ minWidth: 58, height: 58, borderRadius: 29, background: 'rgba(26,105,241,.18)', boxShadow: 'inset 0 0 0 1.5px rgba(90,151,255,.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 28, fontWeight: 700, color: C.primaryHi }}>{toAr(ch.i)}</div>
+            {ch.i > 0 && <div style={{ minWidth: 58, height: 58, borderRadius: 29, background: 'rgba(26,105,241,.18)', boxShadow: 'inset 0 0 0 1.5px rgba(90,151,255,.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 28, fontWeight: 700, color: C.primaryHi }}>{toAr(ch.i)}</div>}
             <div style={{ fontSize: 32, fontWeight: 600, color: C.copy }}>{ch.title}</div>
           </div>
           <div style={{ fontSize: 50, fontWeight: 600, lineHeight: 1.55, color: C.ink }}>
@@ -170,13 +201,13 @@ const Intro: React.FC<{ t: number }> = ({ t }) => {
   if (out <= 0) return null;
   const logoUp = E.inOut(prog(t, l2.a - 0.6, l2.a + 0.4));
   return (
-    <div style={{ position: 'absolute', left: 1020, top: 0, width: 800, height: 1080, opacity: out }}>
+    <div style={{ position: 'absolute', left: 1100, top: 0, width: 800, height: 1080, opacity: out }}>
       <div style={{ position: 'absolute', left: 400, top: lerp(470, 300, logoUp), transform: 'translate(-50%, -50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
         <LogoSymbol id="tour-intro" t={t - 0.2} width={lerp(230, 150, logoUp)} glow={0.6} />
         <Wordmark t={t - 1.1} width={lerp(330, 240, logoUp)} />
       </div>
       {/* Arabic: the row runs right to left, Telegram on the right (Flow mirrors x across the full width) */}
-      <Flow t={t} x={1520} y={700} gap={230} size={96}
+      <Flow t={t} x={1520} y={700} gap={215} size={96}
           appear={[l2.a - 0.2, l2.a + 0.3, l2.a + 0.8]} pulses={[[0, l2.a + 1.2, l2.a + 2.2], [1, l2.a + 2.4, l2.a + 3.4]]}
           lit={[l2.a + 0.4, l2.a + 2.2, l2.a + 3.4]} />
     </div>
@@ -186,7 +217,7 @@ const Intro: React.FC<{ t: number }> = ({ t }) => {
 // ---------------------------------------------------------------- what happens when a signal arrives
 const Card: React.FC<{ k: number; y: number; step: string; title: string; icon: React.ReactNode; children: React.ReactNode }> = ({ k, y, step, title, icon, children }) => (
   <div style={{
-    position: 'absolute', left: 1140, top: y, width: 560, padding: '22px 26px', borderRadius: 26, direction: 'rtl', fontFamily: AR_FONT,
+    position: 'absolute', left: 1240, top: y, width: 560, padding: '22px 26px', borderRadius: 26, direction: 'rtl', fontFamily: AR_FONT,
     background: C.card, boxShadow: `${cardShadow}, inset 0 0 0 1px ${C.cardEdge}`, opacity: k, transform: `translateY(${40 * (1 - k)}px) scale(${0.96 + 0.04 * k})`,
   }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 14, marginBottom: 14 }}>
@@ -210,10 +241,10 @@ const SignalScene: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: 'absolute', inset: 0, opacity: vis }}>
       {/* the link between the cards, with a light running down it */}
-      <div style={{ position: 'absolute', left: 1418, top: 250, width: 4, height: 560, borderRadius: 2, background: 'rgba(90,151,255,.18)' }} />
+      <div style={{ position: 'absolute', left: 1518, top: 250, width: 4, height: 560, borderRadius: 2, background: 'rgba(90,151,255,.18)' }} />
       {[[a + 1.2, a + 1.9], [l38.a - 0.4, l38.a + 0.3]].map(([p0, p1], i) => {
         const k = prog(t, p0, p1);
-        return k > 0 && k < 1 ? <div key={i} style={{ position: 'absolute', left: 1410, top: lerp(260 + i * 270, 500 + i * 270, E.inOut(k)), width: 20, height: 20, borderRadius: 10, background: C.cyan, boxShadow: `0 0 24px ${C.cyan}` }} /> : null;
+        return k > 0 && k < 1 ? <div key={i} style={{ position: 'absolute', left: 1510, top: lerp(260 + i * 270, 500 + i * 270, E.inOut(k)), width: 20, height: 20, borderRadius: 10, background: C.cyan, boxShadow: `0 0 24px ${C.cyan}` }} /> : null;
       })}
       <Card k={c1} y={120} step="01" title="Demo Forex Desk" icon={<TelegramIcon size={46} />}>
         <div style={{ direction: 'ltr', textAlign: 'left', fontFamily: mono, fontSize: 25, lineHeight: 1.5, color: '#D6E2F5', background: 'rgba(255,255,255,.05)', borderRadius: 16, padding: '12px 18px' }}>
@@ -233,7 +264,7 @@ const SignalScene: React.FC<{ t: number }> = ({ t }) => {
         <div style={{ fontSize: 25, fontWeight: 600, color: C.ink }}>أمر شراء XAUUSD · ‎0.01 لوت</div>
         <div style={{ marginTop: 8, fontSize: 22, color: '#7BE3A6', fontWeight: 600 }}>تمت مطابقة قواعدك ← أُرسلت الصفقة</div>
       </Card>
-      <div style={{ position: 'absolute', left: 1140, top: 935, width: 560, direction: 'rtl', fontFamily: AR_FONT, fontSize: 23, fontWeight: 600, color: C.copy, opacity: skip, transform: `translateY(${16 * (1 - skip)}px)`, display: 'flex', gap: 12, alignItems: 'center' }}>
+      <div style={{ position: 'absolute', left: 1240, top: 935, width: 560, direction: 'rtl', fontFamily: AR_FONT, fontSize: 23, fontWeight: 600, color: C.copy, opacity: skip, transform: `translateY(${16 * (1 - skip)}px)`, display: 'flex', gap: 12, alignItems: 'center' }}>
         <span style={{ padding: '6px 14px', borderRadius: 12, background: 'rgba(255,255,255,.07)', color: '#C9D3E6' }}>لا تطابق قواعدك</span>
         <span>← يتم تخطّيها ولا تُرسَل أي صفقة</span>
       </div>
@@ -279,6 +310,9 @@ export const TourAR: React.FC = () => {
     <LangContext.Provider value="ar">
       <AbsoluteFill style={{ background: C.bg, overflow: 'hidden' }}>
         <Sprite />
+        {/* the soundtrack (scripts/tour/audio-tour.mjs): --props='{"audio":"tour-mix.wav"}' with the voice,
+            "tour-music.wav" without it, "" for none */}
+        {AUDIO && <Html5Audio src={staticFile(`tour/audio/${AUDIO}`)} />}
         <Backdrop t={t} ringX={PHONE_X} ringY={PHONE_Y} ringOpacity={0.55 * ringOn} lineOpacity={0.35} glow={0.9} dark={0} pulses={[0.4, SIGNAL[0], OUTRO_AT]} dots={0.8} />
         <AbsoluteFill style={{ opacity: Math.min(fadeIn, fadeOut) }}>
           <Intro t={t} />

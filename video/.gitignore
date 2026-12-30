@@ -11,3 +11,6 @@ out/
 
 # the tour's design exports hold the designer's own details; only the built screens in public/tour are committed
 scripts/tour/design/
+public/tour/vo/
+audio/vo-tour/
+audio/stems-tour/

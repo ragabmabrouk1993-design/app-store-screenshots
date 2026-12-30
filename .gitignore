@@ -4,3 +4,4 @@ __pycache__/
 # Run fonts/install.sh to fetch the Apple fonts; put the Aeonik files in fonts/ by hand.
 fonts/*
 !fonts/install.sh
+video/public/tour/audio/

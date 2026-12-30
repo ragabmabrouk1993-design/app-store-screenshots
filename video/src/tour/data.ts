@@ -1,16 +1,19 @@
-/* Tragram-Tour-AR timeline: the approved script (lines.json, 46 lines in 13 chapters), the app screens each line
-   shows, and when everything happens. Times are in seconds. Chapters whose Arabic voice is already recorded
-   (Maged Magdy, ElevenLabs) use the take's real length; the rest are estimated from the text at the same pace,
-   so the silent preview runs about as long as the narrated film will. */
+/* Tragram-Tour-AR timeline: the script (lines.json, 46 lines in 13 chapters), the app screens each line shows, and
+   when everything happens. Times are in seconds.
+   The voice comes as one clip per chapter. timing.json lists each recorded clip's length and where each of its lines
+   starts and ends inside it; a chapter that has no clip yet is estimated from its text at the recorded pace, so the
+   silent version runs about as long as the narrated film will. To refit the film to a new voice, replace timing.json
+   (scripts/tour/timing.mjs writes it from the clips) and render again: nothing else changes. */
 import LINES from './lines.json';
+import TIMING from './timing.json';
 
 export const CHAPTERS = [
   'المقدمة', 'التحميل وشاشات التعريف', 'إنشاء الحساب', 'الشاشة الرئيسية', 'ربط حساب MT4 أو MT5', 'ربط تيليجرام',
   'القنوات', 'صفحة القناة', 'إعدادات القناة', 'ماذا يحدث عند وصول توصية', 'الإشعارات والأخبار', 'صفحة المزيد', 'الخاتمة',
 ];
 
-// recorded takes (seconds): chapters 0, 1, 2 and 10
-const RECORDED: Record<number, number> = { 0: 29.84, 1: 19.44, 2: 43.52, 10: 9.44 };
+type ClipTiming = { file: string; dur: number; lines: Record<string, [number, number]> };
+const CLIPS = (TIMING as unknown as { chapters: Record<string, ClipTiming> }).chapters;
 const RATE = 11.2;          // Arabic characters per second in the recorded takes
 const LINE_PAD = 0.35;      // breath between lines in an estimated chapter
 const CHAPTER_GAP = 1.7;    // the chapter title has the screen to itself before its first line
@@ -51,8 +54,8 @@ const SPEC: Record<number, LineSpec> = {
   16: { scene: 'phone', shots: [{ s: 'Broker-ConnectMT' }, { s: 'Broker-ChooseServer' }, { s: 'Broker-ConnectMT', tap: [220, 528, 0.75] }] },
   17: { scene: 'phone', shots: [{ s: 'Home-AccountsSheet' }] },
   18: { scene: 'phone', shots: [{ s: 'Home-AccountsSheet' }] },
-  19: { scene: 'phone', shots: [{ s: 'Telegram-Connect', tap: [220, 528, 0.8] }, { s: 'Telegram-Verify' }] },
-  20: { scene: 'phone', shots: [{ s: 'Home-TelegramToast' }] },
+  19: { scene: 'phone', shots: [{ s: 'Telegram-Connect', tap: [220, 528, 0.8] }, { s: 'Telegram-Verify' }, { s: 'Home-TelegramToast', w: 0.7 }] },
+  20: { scene: 'phone', shots: [{ s: 'Home-NoOpenTrades', tap: [326, 316, 0.3] }] },
   21: { scene: 'phone', shots: [{ s: 'Channels-Select', tap: [220, 830, 0.8] }] },
   22: { scene: 'phone', shots: [{ s: 'Channels-Connected-On' }] },
   23: { scene: 'phone', shots: [{ s: 'Channels-SwipeDelete' }, { s: 'Channels-DeleteSheet' }] },
@@ -81,7 +84,7 @@ const SPEC: Record<number, LineSpec> = {
 };
 
 export type Line = { n: number; ch: number; text: string; a: number; b: number; scene: Scene; shots: Array<Shot & { a: number; b: number }> };
-export type Chapter = { i: number; title: string; a: number; first: number; b: number };
+export type Chapter = { i: number; title: string; a: number; first: number; b: number; clip?: string };
 
 const build = () => {
   const raw = LINES as Array<{ n: number; ch: number; text: string }>;
@@ -93,9 +96,14 @@ const build = () => {
     if (c > 0) t += CHAPTER_GAP;
     const first = t;
     const chars = ls.reduce((s, l) => s + l.text.length, 0);
-    const total = RECORDED[c] ?? chars / RATE + LINE_PAD * ls.length;
-    for (const l of ls) {
-      const d = total * (l.text.length / chars);
+    const clip = CLIPS[String(c)];
+    const total = clip ? clip.dur : chars / RATE + LINE_PAD * ls.length;
+    const c0 = t;
+    for (const [k, l] of ls.entries()) {
+      // a recorded line runs from its own start to the next line's start (or the clip's end)
+      if (clip) t = c0 + clip.lines[String(l.n)][0];
+      const next = ls[k + 1];
+      const d = clip ? (next ? clip.lines[String(next.n)][0] : clip.dur) - clip.lines[String(l.n)][0] : total * (l.text.length / chars);
       const spec = SPEC[l.n];
       const ws = (spec.shots || []).map(s => s.w ?? 1), W = ws.reduce((s, w) => s + w, 0);
       let sa = t;
@@ -103,8 +111,8 @@ const build = () => {
       lines.push({ ...l, text: caption(l.text), a: t, b: t + d, scene: spec.scene, shots });
       t += d;
     }
-    t += 0.5;
-    chapters.push({ i: c, title: CHAPTERS[c], a: ca, first, b: t });
+    t = c0 + (clip ? clip.dur : t - c0) + 0.5;
+    chapters.push({ i: c, title: CHAPTERS[c], a: ca, first, b: t, clip: clip?.file });
   }
   return { lines, chapters, duration: t + OUTRO_HOLD };
 };

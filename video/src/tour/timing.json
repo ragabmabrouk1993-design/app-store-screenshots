@@ -1,0 +1,7 @@
+{
+  "voice": "Maged Magdy (ElevenLabs), the takes recorded on Dec 11; chapters without a clip are estimated",
+  "chapters": {
+    "0": { "file": "tour/vo/ch00.mp3", "dur": 29.88, "lines": { "1": [0, 9.28], "2": [9.32, 24.24], "3": [24.28, 29.92] } },
+    "10": { "file": "tour/vo/ch10.mp3", "dur": 9.48, "lines": { "40": [0, 4.24], "41": [4.28, 9.52] } }
+  }
+}
